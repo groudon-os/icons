@@ -1,91 +1,108 @@
 gvec 1
 canvas 48 48
 
-radial g0 37.993 43.5 4.1873
+radial g0 0 0 5.0095
     stop 0 #181818
     stop 1 #18181800
 end
-radial g1 -10.007 -43.5 4.1873
-    stop 0 #181818
-    stop 1 #18181800
-end
-linear g2 25.0581 47.0277 25.0581 39.9994
+linear g1 25.0581 47.0277 25.0581 39.9994
     stop 0 #18181800
     stop 0.5 #181818
     stop 1 #18181800
 end
-radial g3 24.0001 48.0781 52.5626
+radial g2 0 0 78.8336
     stop 0 #005FB1
     stop 0.704952 #00336E
     stop 1 #001746
 end
-linear g4 7.7971 45.2932 7.7971 5.2405
+linear g3 7.7971 45.2932 7.7971 5.2405
     stop 0 #00142E
     stop 1 #1C4E82
 end
-linear g5 14.4373 6.2585 16.4054 26.8284
+linear g4 14.4373 6.2585 19.1767 26.1688
     stop 0 #487EB2
     stop 1 #144579
 end
-linear g6 24 6 24 44
+linear g5 24 6 24 44
     stop 0 #FFFFFF
     stop 0.063165 #FFFFFF3C
     stop 0.950563 #FFFFFF28
     stop 1 #FFFFFF64
 end
-radial g7 24 37.3978 8.5247
+radial g6 0 0 13.4562
     stop 0 #000000
     stop 0.635671 #000000
     stop 1 #00000000
 end
-linear g8 93.9429 232.5 97.3757 232.5
+linear g7 93.9429 232.5 97.3757 232.5
     stop 0 #B4B4B496
     stop 1 #E4E4E496
 end
-linear g9 22.4738 31.266 31.0568 31.266
+linear g8 22.4738 31.266 31.0568 31.266
     stop 0 #87DF08
     stop 1 #62A805
 end
-linear g10 22.9253 28.5385 22.9253 23.0155
+linear g9 22.9253 28.5385 22.9253 23.0155
     stop 0 #B5EC90
     stop 0.26238 #ADEC55
     stop 0.704952 #3A9501
     stop 1 #49A02B
 end
-linear g11 28.6934 27.5931 28.6934 24.8503
+linear g10 28.6934 27.5931 28.6934 24.8503
     stop 0 #C0F0A4
     stop 0.26238 #79E72F
     stop 0.704952 #62E52B
     stop 1 #49A02B
 end
-linear g12 20.6115 18.1236 23.1368 28.4179
+linear g11 20.6115 18.1236 25.2234 27.378
     stop 0 #FFFFFF
     stop 1 #FFFFFF00
 end
-linear g13 26.5545 37.2048 25.9517 34.9549
+linear g12 26.5545 37.2048 26.2794 34.9155
     stop 0 #3689E600
     stop 1 #2B63A0
 end
 
-push
+layer 0 0 48 48 0.4
 matrix 1.157895 0 0 0.571429 -3.7895 19.1429
+push
+matrix 1 0 0 0.698678 37.993 43.5
 fill @g0
-opacity 0.4
-rect 38 40 5 7
+rect 0.007 -5.0095 5 10.0189
+pop
 push
 scale -1 -1
+push
+matrix 1 0 0 0.698678 -10.007 -43.5
+fill @g0
+rect 0.007 -5.0095 5 10.0189
+pop
+pop
 fill @g1
-rect -10 -47 5 7
-pop
-fill @g2
 rect 10 40 28 7
+end
+push
+matrix 1 0 0 0.44456 24.0001 48.0781
+fill @g2
+path
+    move -17.5001 -95.7758
+    line 17.4999 -95.7758
+    arc 4.4988 2 90 0 1 19.4999 -91.277
+    line 19.4999 -12.5475
+    arc 4.4988 2 90 0 1 17.4999 -8.0486
+    line -17.5001 -8.0486
+    arc 4.4988 2 90 0 1 -19.5001 -12.5475
+    line -19.5001 -91.277
+    arc 4.4988 2 90 0 1 -17.5001 -95.7758
+    close
+end
 pop
-fill @g3
-stroke @g4
+fill none
+stroke @g3
 cap round
 join round
 roundrect 4.5 5.5 39 39 2
-fill @g5
+fill @g4
 stroke none
 winding evenodd
 path
@@ -98,11 +115,11 @@ path
     line 6.2169 6
     close
 end
-push
+layer 0 0 48 48 0.5
+layer 0 0 48 48 0.4
 translate 3.5 -4
 fill #FFFFFF
 winding nonzero
-opacity 0.2
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -136,12 +153,12 @@ path
     close
 end
 pop
-pop
+end
+layer 0 0 48 48 0.6
 push
 translate 27 -3
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -153,7 +170,6 @@ push
 translate 28 0
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -165,7 +181,6 @@ push
 translate 29 -2
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -173,11 +188,11 @@ path
     close
 end
 pop
-push
+end
+layer 0 0 48 48 0.4
 translate 30 4.5
 fill #FFFFFF
 winding nonzero
-opacity 0.2
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -211,14 +226,13 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.6
 translate -4 10.5
 push
 translate 27 -3
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -230,7 +244,6 @@ push
 translate 28 0
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -242,7 +255,6 @@ push
 translate 29 -2
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -250,12 +262,12 @@ path
     close
 end
 pop
-pop
+end
 push
 matrix 0.258819 -0.965926 0.965926 0.258819 13.1376 15.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.4
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -267,7 +279,7 @@ push
 matrix 0.258819 -0.965926 0.965926 0.258819 16.1376 15.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.4
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -279,7 +291,7 @@ push
 matrix 0.258819 -0.965926 0.965926 0.258819 14.1376 14.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.4
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -287,13 +299,13 @@ path
     close
 end
 pop
-push
+layer 0 0 48 48 0.2
 translate -20 5.0172
 push
 matrix 0.258819 -0.965926 0.965926 0.258819 13.1376 15.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.08
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -305,7 +317,7 @@ push
 matrix 0.258819 -0.965926 0.965926 0.258819 16.1376 15.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.08
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -317,7 +329,7 @@ push
 matrix 0.258819 -0.965926 0.965926 0.258819 14.1376 14.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.08
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -325,12 +337,11 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.4
 translate 18 -1
 fill #FFFFFF
 winding nonzero
-opacity 0.2
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -364,14 +375,13 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.6
 translate -6 2.5
 push
 translate 27 -3
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -383,7 +393,6 @@ push
 translate 28 0
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -395,7 +404,6 @@ push
 translate 29 -2
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -403,14 +411,14 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.2
 translate -2 4.0172
 push
 matrix 0.258819 -0.965926 0.965926 0.258819 13.1376 15.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.08
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -422,7 +430,7 @@ push
 matrix 0.258819 -0.965926 0.965926 0.258819 16.1376 15.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.08
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -434,7 +442,7 @@ push
 matrix 0.258819 -0.965926 0.965926 0.258819 14.1376 14.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.08
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -442,12 +450,11 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.4
 translate -1 -4
 fill #FFFFFF
 winding nonzero
-opacity 0.2
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -481,12 +488,11 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.4
 translate 7 -5
 fill #FFFFFF
 winding nonzero
-opacity 0.2
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -520,14 +526,13 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.6
 translate -19 -2
 push
 translate 27 -3
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -539,7 +544,6 @@ push
 translate 28 0
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -551,7 +555,6 @@ push
 translate 29 -2
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -559,14 +562,14 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.2
 translate -13 0.0172
 push
 matrix 0.258819 -0.965926 0.965926 0.258819 13.1376 15.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.08
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -578,7 +581,7 @@ push
 matrix 0.258819 -0.965926 0.965926 0.258819 16.1376 15.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.08
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -590,7 +593,7 @@ push
 matrix 0.258819 -0.965926 0.965926 0.258819 14.1376 14.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.08
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -598,12 +601,11 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.4
 matrix -1 0 0 1 19 13
 fill #FFFFFF
 winding nonzero
-opacity 0.2
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -637,14 +639,13 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.6
 matrix -1 0 0 -1.25 45.5 42
 push
 translate 27 -3
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -656,7 +657,6 @@ push
 translate 28 0
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -668,7 +668,6 @@ push
 translate 29 -2
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -676,12 +675,11 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.4
 matrix -1 0 0 1 19 2.5
 fill #FFFFFF
 winding nonzero
-opacity 0.2
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -715,12 +713,11 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.4
 translate 5 7
 fill #FFFFFF
 winding nonzero
-opacity 0.2
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -754,14 +751,13 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.6
 translate -19.5 3
 push
 translate 27 -3
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -773,7 +769,6 @@ push
 translate 28 0
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -785,7 +780,6 @@ push
 translate 29 -2
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -793,14 +787,14 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.2
 translate 2 20
 push
 matrix 0.258819 -0.965926 0.965926 0.258819 13.1376 15.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.08
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -812,7 +806,7 @@ push
 matrix 0.258819 -0.965926 0.965926 0.258819 16.1376 15.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.08
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -824,7 +818,7 @@ push
 matrix 0.258819 -0.965926 0.965926 0.258819 14.1376 14.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.08
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -832,14 +826,13 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.6
 translate 1.5 -6
 push
 translate 27 -3
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -851,7 +844,6 @@ push
 translate 28 0
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -863,7 +855,6 @@ push
 translate 29 -2
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -871,12 +862,11 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.4
 translate 25.5 7
 fill #FFFFFF
 winding nonzero
-opacity 0.2
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -910,14 +900,13 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.6
 translate 0.5 10
 push
 translate 27 -3
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -929,7 +918,6 @@ push
 translate 28 0
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -941,7 +929,6 @@ push
 translate 29 -2
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -949,14 +936,14 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.2
 translate 9 15
 push
 matrix 0.258819 -0.965926 0.965926 0.258819 13.1376 15.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.08
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -968,7 +955,7 @@ push
 matrix 0.258819 -0.965926 0.965926 0.258819 16.1376 15.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.08
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -980,7 +967,7 @@ push
 matrix 0.258819 -0.965926 0.965926 0.258819 14.1376 14.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.08
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -988,12 +975,11 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.4
 matrix 1 0 0 -1 24 49
 fill #FFFFFF
 winding nonzero
-opacity 0.2
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -1027,14 +1013,13 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.6
 matrix 1 0 0 -1 -27 49
 push
 translate 27 -3
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -1046,7 +1031,6 @@ push
 translate 28 0
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -1058,7 +1042,6 @@ push
 translate 29 -2
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -1066,14 +1049,14 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.2
 matrix 1 0 0 -1 -21 46.9828
 push
 matrix 0.258819 -0.965926 0.965926 0.258819 13.1376 15.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.08
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -1085,7 +1068,7 @@ push
 matrix 0.258819 -0.965926 0.965926 0.258819 16.1376 15.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.08
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -1097,7 +1080,7 @@ push
 matrix 0.258819 -0.965926 0.965926 0.258819 14.1376 14.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.08
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -1105,12 +1088,11 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.4
 matrix 1 0 0 -1 6 57
 fill #FFFFFF
 winding nonzero
-opacity 0.2
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -1144,14 +1126,13 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.6
 translate -7 24.9828
 push
 translate 27 -3
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -1163,7 +1144,6 @@ push
 translate 28 0
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -1175,7 +1155,6 @@ push
 translate 29 -2
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -1183,14 +1162,14 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.2
 translate -1 27
 push
 matrix 0.258819 -0.965926 0.965926 0.258819 13.1376 15.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.08
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -1202,7 +1181,7 @@ push
 matrix 0.258819 -0.965926 0.965926 0.258819 16.1376 15.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.08
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -1214,7 +1193,7 @@ push
 matrix 0.258819 -0.965926 0.965926 0.258819 14.1376 14.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.08
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -1222,12 +1201,11 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.4
 translate 30 23.5
 fill #FFFFFF
 winding nonzero
-opacity 0.2
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -1261,14 +1239,13 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.6
 translate 0 19.9828
 push
 translate 27 -3
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -1280,7 +1257,6 @@ push
 translate 28 0
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -1292,7 +1268,6 @@ push
 translate 29 -2
 fill #FFFFFF
 winding nonzero
-opacity 0.3
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -1300,14 +1275,14 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 48 48 0.2
 translate 6 22
 push
 matrix 0.258819 -0.965926 0.965926 0.258819 13.1376 15.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.08
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -1319,7 +1294,7 @@ push
 matrix 0.258819 -0.965926 0.965926 0.258819 16.1376 15.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.08
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -1331,7 +1306,7 @@ push
 matrix 0.258819 -0.965926 0.965926 0.258819 14.1376 14.1468
 fill #FFFFFF
 winding nonzero
-opacity 0.08
+opacity 0.8
 path
     move 10 17.5
     arc 0.5 0.5 0 1 1 9 17.5
@@ -1339,7 +1314,8 @@ path
     close
 end
 pop
-pop
+end
+end
 fill #003C7B
 winding nonzero
 opacity 0.1
@@ -1401,21 +1377,24 @@ path
     close
 end
 fill none
-stroke @g6
+stroke @g5
 opacity 0.5
 roundrect 5.5 6.5 37 37 1
-fill @g7
+push
+matrix 1 0 0 0.401342 24 37.3978
+fill @g6
 stroke none
 opacity 0.1
 path
-    move 37.4562 37.3978
-    cubic 37.4562 40.3805 31.4317 42.7984 24 42.7984
-    cubic 16.5683 42.7984 10.5438 40.3805 10.5438 37.3978
-    cubic 10.5438 34.4152 16.5683 31.9973 24 31.9973
-    cubic 31.4317 31.9973 37.4562 34.4152 37.4562 37.3978
+    move 13.4562 0.0001
+    cubic 13.4562 7.4318 7.4317 13.4563 0 13.4563
+    cubic -7.4317 13.4563 -13.4562 7.4318 -13.4562 0.0001
+    cubic -13.4562 -7.4315 -7.4317 -13.4561 0 -13.4561
+    cubic 7.4317 -13.4561 13.4562 -7.4315 13.4562 0.0001
     close
 end
-fill @g8
+pop
+fill @g7
 stroke #FFFFFF
 miter 10
 opacity 0.6
@@ -1436,7 +1415,7 @@ path
     cubic 33.5 33.0291 28.5 21.7939 28.5 21.7939
     line 28.5 12.6216
 end
-fill @g9
+fill @g8
 stroke #2DB406
 cap butt
 join miter
@@ -1461,8 +1440,8 @@ path
     line 18.3078 27.2574
     close
 end
-fill @g10
-stroke @g11
+fill @g9
+stroke @g10
 width 0.978
 join round
 miter 10
@@ -1475,7 +1454,7 @@ path
     line 29.5942 26.9921
     close
 end
-fill @g12
+fill @g11
 stroke none
 opacity 0.6
 path
@@ -1488,7 +1467,7 @@ path
     close
 end
 fill none
-stroke @g13
+stroke @g12
 opacity 0.05
 path
     move 32.7845 37.3334

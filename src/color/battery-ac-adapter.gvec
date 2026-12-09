@@ -14,58 +14,54 @@ linear g2 -33.2621 39.3672 -33.2621 43.3613
     stop 0.5 #000000
     stop 1 #00000000
 end
-radial g3 -20.4974 41.3594 2.8271
+radial g3 0 0 4
     stop 0 #000000
     stop 1 #00000000
 end
-radial g4 -42.4974 41.3594 2.8271
-    stop 0 #000000
-    stop 1 #00000000
-end
-radial g5 24 29 7.1158
+radial g4 0 0 12.9224
     stop 0 #666666
     stop 1 #282828
 end
-linear g6 26 5 26 29.4546
+linear g5 26 5 26 29.4546
     stop 0 #FFE16B
     stop 1 #F9C440
 end
-linear g7 25 -31.9708 25 -43
+linear g6 25 -31.9708 25 -43
     stop 0 #4D4D4D
     stop 1 #4D4D4D
 end
-linear g8 22.5784 27.3351 22.5784 41.7347
+linear g7 22.5784 27.3351 22.5784 41.7347
     stop 0 #FFFFFF
     stop 0.185066 #FFFFFF3C
     stop 0.87953 #FFFFFF28
     stop 1 #FFFFFF64
 end
-linear g9 24.8568 41.3674 24.8568 33.6531
+linear g8 24.8568 41.3674 24.8568 33.6531
     stop 0 #4D4D4D
     stop 1 #282828
 end
-linear g10 29.0547 41.8696 29.0547 44.595
+linear g9 29.0547 41.8696 29.0547 44.595
     stop 0 #A0A0A0
     stop 1 #4A4A4A
 end
-linear g11 29.4354 41.2037 29.4354 35.5226
+linear g10 29.4354 41.2037 29.4354 35.5226
     stop 0 #A5A6A8
     stop 1 #E8E8E8
 end
-linear g12 29.7401 35.4384 29.7401 41.208
+linear g11 29.7401 35.4384 29.7401 41.208
     stop 0 #B3B3B3
     stop 1 #DADADA
 end
-linear g13 24 31.4017 33 31.4017
+linear g12 24 31.4017 33 31.4017
     stop 0 #FFFFFF
     stop 1 #FFFFFF00
 end
-linear g14 24.5255 9.4542 24.5255 18
+linear g13 24.5255 9.4542 24.5255 18
     stop 0 #FFFFFF
     stop 1 #FFFFFF28
     stop 1 #FFFFFF64
 end
-linear g15 29.4213 16 29.4213 25.0716
+linear g14 29.4213 16 29.4213 25.0716
     stop 0 #FFFFFF
     stop 0 #FFFFFF3C
     stop 0.820899 #FFFFFF28
@@ -111,35 +107,53 @@ fill @g2
 stroke none
 opacity 0.3
 rect -42.4974 39.3672 22 3.9941
+push
+matrix 1 0 0 0.499537 -20.4974 41.3594
 fill @g3
 path
-    move -20.4974 39.3613
-    line -20.4974 43.3576
-    cubic -18.2924 43.3425 -16.4974 42.4598 -16.4974 41.3665
-    cubic -16.4974 40.2732 -18.2924 39.3763 -20.4974 39.3613
-    close
-end
-fill @g4
-path
-    move -42.4974 39.3613
-    line -42.4974 43.3576
-    cubic -44.7024 43.3425 -46.4974 42.4598 -46.4974 41.3665
-    cubic -46.4974 40.2732 -44.7024 39.3763 -42.4974 39.3613
+    move 0 -4
+    line 0 4
+    cubic 2.205 3.9698 4 2.2028 4 0.0142
+    cubic 4 -2.1745 2.205 -3.9698 0 -4
     close
 end
 pop
-fill @g5
+push
+matrix 1 0 0 0.499537 -42.4974 41.3594
+fill @g3
+path
+    move 0 -4
+    line 0 4
+    cubic -2.205 3.9698 -4 2.2028 -4 0.0142
+    cubic -4 -2.1745 -2.205 -3.9698 0 -4
+    close
+end
+pop
+pop
+push
+matrix 1 0 0 0.303223 24 29
+fill @g4
+stroke none
+winding nonzero
+path
+    move 10.504 13.1916
+    arc 21.4496 10.504 90 1 1 -10.504 13.1916
+    arc 21.4496 10.504 90 1 1 10.504 13.1916
+    close
+end
+pop
+fill none
 stroke #333333
 width 0.9999
-winding nonzero
 path
     move 34.504 33
     arc 10.504 6.504 0 1 1 13.496 33
     arc 10.504 6.504 0 1 1 34.504 33
     close
 end
-fill @g6
+fill @g5
 stroke none
+winding nonzero
 opacity 0.15
 path
     move 25.9512 3.002
@@ -174,13 +188,13 @@ path
 end
 push
 scale 1 -1
-fill @g7
+fill @g6
 stroke #2A2A2A
 opacity 1
 roundrect 13.496 -42.504 21.008 10.008 1
 pop
 fill none
-stroke @g8
+stroke @g7
 width 1
 join miter
 opacity 0.4
@@ -196,7 +210,7 @@ path
     cubic 22.4078 27.5559 23.204 27.5001 24 27.5
     close
 end
-fill @g9
+fill @g8
 stroke none
 opacity 1
 path
@@ -212,7 +226,7 @@ path
     close
 end
 fill #999999
-stroke @g10
+stroke @g9
 path
     move 30.5006 43.1667
     cubic 30.5008 44.1108 30.0529 44.5 29.5006 44.5
@@ -227,8 +241,8 @@ path
     line 19.5 40.5
     close
 end
-fill @g11
-stroke @g12
+fill @g10
+stroke @g11
 path
     move 30.5006 39
     cubic 30.5008 40.0621 30.0529 40.5 29.5006 40.5
@@ -244,13 +258,13 @@ path
     close
 end
 fill none
-stroke @g13
+stroke @g12
 opacity 0.2
 path
     move 15.5 31.4017
     line 32.5 31.4017
 end
-fill @g6
+fill @g5
 stroke #AD5F0080
 join round
 opacity 1
@@ -264,7 +278,7 @@ path
     close
 end
 fill none
-stroke @g14
+stroke @g13
 cap round
 join miter
 path
@@ -273,7 +287,7 @@ path
     line 24.0616 9.7378
     line 22.9329 14.6872
 end
-stroke @g15
+stroke @g14
 cap square
 opacity 0.8
 path

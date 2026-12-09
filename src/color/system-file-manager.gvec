@@ -21,24 +21,20 @@ linear g3 14.2032 6.0329 14.2032 58.0893
     stop 0.942684 #FFFFFF28
     stop 1 #FFFFFF64
 end
-radial g4 53.9916 59 3.8766
+radial g4 0 0 6.0114
     stop 0 #181818
     stop 1 #18181800
 end
-radial g5 -10.0084 -59 3.8766
-    stop 0 #181818
-    stop 1 #18181800
-end
-linear g6 33.6627 61.5198 33.6627 56.4996
+linear g5 33.6627 61.5198 33.6627 56.4996
     stop 0 #18181800
     stop 0.5 #181818
     stop 1 #18181800
 end
-linear g7 31.7814 1.6263 31.7814 66.2915
+linear g6 31.7814 1.6263 31.7814 66.2915
     stop 0 #64BAFF
     stop 1 #3689E6
 end
-linear g8 32 15.9045 32 57.9543
+linear g7 32 15.9045 32 57.9543
     stop 0 #FFFFFF
     stop 0.096652 #FFFFFF3C
     stop 0.942684 #FFFFFF28
@@ -97,16 +93,26 @@ path
     cubic 7.6 5.5955 5.3735 8.012 5.5 10.6254
     cubic 5.5102 23.0451 5.4795 35.4658 5.5153 47.8849
 end
+push
+matrix 1 0 0 0.41588 53.9916 59
 fill @g4
 stroke none
 opacity 0.6
-rect 54 56.5 6 5
+rect 0.0084 -6.0113 6 12.0227
+pop
 push
 scale -1 -1
-fill @g5
-rect -10 -61.5 6 5
+push
+matrix 1 0 0 0.41588 -10.0084 -59
+fill @g4
+stroke none
+opacity 0.6
+rect 0.0084 -6.0113 6 12.0227
 pop
-fill @g6
+pop
+fill @g5
+stroke none
+opacity 0.6
 rect 10 56.5 44 5
 fill #002E99
 opacity 0.05
@@ -127,22 +133,20 @@ path
     move 10.5 13
     line 53.5 13
     arc 5.5 5 0 0 1 59 18
-    line 59 18
     arc 5.5 5 0 0 1 53.5 23
     line 10.5 23
     arc 5.5 5 0 0 1 5 18
-    line 5 18
     arc 5.5 5 0 0 1 10.5 13
     close
 end
-fill @g7
+fill @g6
 stroke #0D52BF80
 cap butt
 join miter
 opacity 1
 roundrect 4.5 14.5 55 45 6
 fill none
-stroke @g8
+stroke @g7
 cap round
 join round
 opacity 0.3

@@ -19,11 +19,11 @@ linear g3 8.569 11.2557 22.3982 13
     stop 0.5 #FFFFFF
     stop 1 #EDEDED
 end
-radial g4 24.6371 42.5473 11.0855
+radial g4 0 0 22.5409
     stop 0 #000000
     stop 1 #00000000
 end
-radial g5 29.1802 42.6098 4.7454
+radial g5 0 0 7.3982
     stop 0 #000000
     stop 1 #00000000
 end
@@ -166,26 +166,31 @@ path
     line 7.3107 12.9693
     close
 end
+push
+matrix 1 0 0 0.241863 24.6371 42.5473
 fill @g4
 stroke none
 opacity 0.1422
 path
-    move 47.1779 42.5473
-    arc 22.5409 5.4518 0 1 1 2.0962 42.5473
-    arc 22.5409 5.4518 0 1 1 47.1779 42.5473
+    move 22.5408 0.0001
+    arc 22.5409 22.5408 0 1 1 -22.5409 0.0001
+    arc 22.5409 22.5408 0 1 1 22.5408 0.0001
     close
 end
+pop
+push
+matrix 1 0 0 0.411433 29.1802 42.6098
 fill @g5
+stroke none
 opacity 0.2802
 path
-    move 36.5784 42.6098
-    arc 7.3982 3.0439 0 0 1 21.782 42.6098
-    arc 7.3982 3.0439 0 1 1 36.5784 42.6098
+    move 7.3982 0
+    arc 7.3982 7.3982 0 0 1 -7.3982 0
+    arc 7.3982 7.3982 0 1 1 7.3982 0
     close
 end
+pop
 fill @g6
-stroke #878787
-opacity 1
 path
     move 34.5 40.0611
     line 34.5 29.567

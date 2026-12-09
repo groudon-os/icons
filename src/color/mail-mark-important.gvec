@@ -7,13 +7,13 @@ linear g0 7.733 -2 7.733 19
     stop 0.66094 #F9C440
     stop 1 #E48B20
 end
-linear g1 8.4162 4 8.4162 11
+linear g1 8.4162 4 8.43 11
     stop 0 #FFFFFF
     stop 0.000229 #FFFFFF3C
     stop 1 #FFFFFF28
     stop 1 #FFFFFF64
 end
-linear g2 8.4162 4 8.4162 11
+linear g2 8.4162 4 8.43 11
     stop 0 #FFFFFF
     stop 0.48087 #FFFFFF3C
     stop 1 #FFFFFF28

@@ -1,7 +1,7 @@
 gvec 1
 canvas 24 24
 
-radial g0 9.35 8.9762 6.7674
+radial g0 0 0 8.291
     stop 0 #000000
     stop 1 #00000000
 end
@@ -34,27 +34,33 @@ end
 
 push
 matrix -0.783983 0 0 0.905173 14.3302 4.875
+push
+matrix 1 0 0 0.666241 9.35 8.9762
 fill @g0
 winding evenodd
 opacity 0.1412
 path
-    move 1.059 8.9762
-    arc 8.291 5.5238 0 1 1 17.641 8.9762
-    arc 8.291 5.5238 0 0 1 1.059 8.9762
+    move -8.291 0
+    arc 8.291 8.291 90 1 1 8.291 0
+    arc 8.291 8.291 90 0 1 -8.291 0
     close
 end
 pop
+pop
 push
 matrix -0.783983 0 0 0.905173 24.3302 9.875
+push
+matrix 1 0 0 0.666241 9.35 8.9762
 fill @g0
 winding evenodd
 opacity 0.1412
 path
-    move 1.059 8.9762
-    arc 8.291 5.5238 0 1 1 17.641 8.9762
-    arc 8.291 5.5238 0 0 1 1.059 8.9762
+    move -8.291 0
+    arc 8.291 8.291 90 1 1 8.291 0
+    arc 8.291 8.291 90 0 1 -8.291 0
     close
 end
+pop
 pop
 fill @g1
 stroke #206B0080

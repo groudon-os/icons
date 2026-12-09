@@ -5,7 +5,7 @@ linear g0 28.8747 4.8097 28.8747 43.3542
     stop 0 #9BDB4D
     stop 1 #68B723
 end
-linear g1 28.213 15.6111 16.7374 38.0732
+linear g1 28.213 15.6111 16.4469 37.92
     stop 0 #FFFFFF
     stop 0.001642 #FFFFFF3C
     stop 0.392394 #FFFFFF28

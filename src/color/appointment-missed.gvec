@@ -1,15 +1,15 @@
 gvec 1
 canvas 64 64
 
-radial g0 32 57.0002 12.9615
+radial g0 0 0 24
     stop 0 #000000
     stop 1 #00000000
 end
-radial g1 32 59.0006 8.9442
+radial g1 0 0 16
     stop 0 #000000
     stop 1 #00000000
 end
-radial g2 32.0002 -5.7808 73.9697
+radial g2 0 0 76.0803
     stop 0 #F4F4F4
     stop 1 #DADADA
 end
@@ -25,7 +25,7 @@ radial g4 31.5 31.0053 1.9158
     stop 0.619888 #837874
     stop 1 #B4B2AA
 end
-radial g5 7.0711 90.4944 6.2048
+radial g5 0 0 11
     stop 0 #3D3D3D
     stop 0.5 #6868687F
     stop 1 #68686800
@@ -41,32 +41,40 @@ linear g7 6.685 64.0424 6.685 91.8475
     stop 1 #FFFFFF64
 end
 
+push
+matrix 1 0 0 0.291667 32 57.0002
 fill @g0
 opacity 0.2
 path
-    move 56 57.0017
-    arc 24 6.9986 0 1 1 8 57.0017
-    arc 24 6.9986 0 1 1 56 57.0017
+    move 24 0.0051
+    arc 24 23.9951 0 1 1 -24 0.0051
+    arc 24 23.9951 0 1 1 24 0.0051
     close
 end
+pop
+push
+matrix 1 0 0 0.312494 32 59.0006
 fill @g1
 opacity 0.4
 path
-    move 48 59.0017
-    arc 16 4.9989 0 1 1 16 59.0017
-    arc 16 4.9989 0 1 1 48 59.0017
+    move 16 0.0035
+    arc 16 15.9967 0 1 1 -16 0.0035
+    arc 16 15.9967 0 1 1 16 0.0035
     close
 end
+pop
+push
+matrix 1 0 0 0.945286 32.0002 -5.7808
 fill @g2
-opacity 1
 path
-    move 32 2.5
-    cubic 15.7229 2.5 2.5 15.7229 2.5 32
-    cubic 2.5 48.2771 15.7229 61.5 32 61.5
-    cubic 48.2771 61.5 61.5 48.2771 61.5 32
-    cubic 61.5 15.7229 48.2771 2.5 32 2.5
+    move -0.0002 8.7601
+    cubic -16.2773 8.7601 -29.5002 22.7484 -29.5002 39.9676
+    cubic -29.5002 57.1868 -16.2773 71.1751 -0.0002 71.1751
+    cubic 16.2769 71.1751 29.4998 57.1868 29.4998 39.9676
+    cubic 29.4998 22.7484 16.2769 8.7601 -0.0002 8.7601
     close
 end
+pop
 fill none
 stroke #000000
 cap round
@@ -315,13 +323,16 @@ path
 end
 push
 translate 40.9271 -29.9947
+push
+matrix 1 0 0 0.318182 7.0711 90.4944
 fill @g5
 path
-    move 18.0711 90.4944
-    arc 11 3.5 0 1 1 -3.9289 90.4944
-    arc 11 3.5 0 1 1 18.0711 90.4944
+    move 11 0
+    arc 11 11 0 1 1 -11 0
+    arc 11 11 0 1 1 11 0
     close
 end
+pop
 fill @g6
 opacity 0.99
 path

@@ -7,7 +7,7 @@ linear g0 7.2242 4 7.2242 10
     stop 0.666667 #C6262E
     stop 1 #7A0000
 end
-linear g1 7.2242 4 7.2242 10
+linear g1 7.2242 4 6.8203 9.9727
     stop 0 #FFFFFF
     stop 0.333333 #FFFFFF3C
     stop 0.666667 #FFFFFF28

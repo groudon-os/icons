@@ -6,25 +6,21 @@ linear g0 -33.2621 40.1613 -33.2621 43.7613
     stop 0.5 #000000
     stop 1 #00000000
 end
-radial g1 -20.4974 41.9576 2.6833
+radial g1 0 0 4
     stop 0 #000000
     stop 1 #00000000
 end
-radial g2 -42.4974 41.9576 2.6833
-    stop 0 #000000
-    stop 1 #00000000
-end
-linear g3 27.6688 68.3839 27.6688 28.3447
+linear g2 27.6688 68.3839 27.6688 28.3447
     stop 0 #261E2B
     stop 1 #352F39
 end
-linear g4 32 4.0749 32 57.5393
+linear g3 32 4.0749 32 57.5393
     stop 0 #FFFFFF
     stop 0.021958 #FFFFFF4C
     stop 0.980047 #FFFFFF40
     stop 1 #FFFFFF99
 end
-linear g5 23.2 18.0185 31.2 63.5741
+linear g4 23.2 18.0185 45.689 26.9044
     stop 0 #FFFFFF
     stop 1 #FFFFFF00
 end
@@ -35,27 +31,33 @@ fill @g0
 winding evenodd
 opacity 0.3
 rect -42.4974 40.1613 22 3.6
+push
+matrix 1 0 0 0.45 -20.4974 41.9576
 fill @g1
 path
-    move -20.4974 40.1576
-    line -20.4974 43.7576
-    cubic -18.2924 43.744 -16.4974 42.9488 -16.4974 41.9639
-    cubic -16.4974 40.979 -18.2924 40.1711 -20.4974 40.1576
-    close
-end
-fill @g2
-path
-    move -42.4974 40.1576
-    line -42.4974 43.7576
-    cubic -44.7024 43.744 -46.4974 42.9488 -46.4974 41.9639
-    cubic -46.4974 40.979 -44.7024 40.1711 -42.4974 40.1576
+    move 0 -4.0001
+    line 0 3.9999
+    cubic 2.205 3.9697 4 2.2027 4 0.014
+    cubic 4 -2.1746 2.205 -3.9699 0 -4.0001
     close
 end
 pop
-fill @g3
+push
+matrix 1 0 0 0.45 -42.4974 41.9576
+fill @g1
+path
+    move 0 -4.0001
+    line 0 3.9999
+    cubic -2.205 3.9697 -4 2.2027 -4 0.014
+    cubic -4 -2.1746 -2.205 -3.9699 0 -4.0001
+    close
+end
+pop
+pop
+fill @g2
 roundrect 15.5 2.5 33 57 2
 fill none
-stroke @g4
+stroke @g3
 cap round
 join round
 opacity 0.15
@@ -65,7 +67,7 @@ cap butt
 join miter
 opacity 0.7
 roundrect 15.5 2.5 33 57 2
-fill @g5
+fill @g4
 stroke none
 opacity 0.2
 path

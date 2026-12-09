@@ -6,61 +6,62 @@ linear g0 19.0509 43 19.0509 46
     stop 0.5 #000000
     stop 1 #00000000
 end
-radial g1 3.5117 44.4824 2.214
+radial g1 0 0 3.3874
     stop 0 #000000
     stop 1 #00000000
 end
-radial g2 44.4883 44.4824 2.214
-    stop 0 #000000
-    stop 1 #00000000
-end
-linear g3 30.9222 23.3729 30.9222 69.1709
+linear g2 30.9222 23.3729 30.9222 69.1709
     stop 0 #FFFFFF
     stop 0.065624 #DDDDDD
     stop 0.66094 #ABACAE
     stop 1 #89898B
 end
-linear g4 54.3531 25.2822 54.3531 53.4678
+linear g3 54.3531 25.2822 54.3531 53.4678
     stop 0 #FFFFFF
     stop 0.034578 #FFFFFF3C
     stop 0.963757 #FFFFFF28
     stop 1 #FFFFFF64
 end
-linear g5 38.6237 31.0017 38.6237 52.9944
+linear g4 38.6237 31.0017 38.6237 52.9944
     stop 0 #F8F8F8
     stop 1 #EFEFF0
 end
 
 push
 scale 1.066667 1.066667
-push
+layer 0 0 60 60 0.4
 matrix 1.25 0 0 1 0 10
 fill @g0
-opacity 0.4
 rect 3.6 43 40.8 3
+push
+matrix 1 0 0 0.427192 3.5117 44.4824
 fill @g1
 path
-    move 3.6 43.0001
-    cubic 3.6 43.0001 3.6 46 3.6 46
-    cubic 2.1109 46.0056 0 45.3279 0 44.4999
-    cubic 0 43.6719 1.6618 43.0001 3.6 43.0001
-    close
-end
-fill @g2
-path
-    move 44.4 43.0001
-    cubic 44.4 43.0001 44.4 46 44.4 46
-    cubic 45.8891 46.0056 48 45.3279 48 44.4999
-    cubic 48 43.6719 46.3382 43.0001 44.4 43.0001
+    move 0.0883 -3.4698
+    cubic 0.0883 -3.4698 0.0883 3.5524 0.0883 3.5524
+    cubic -1.4008 3.5656 -3.5117 1.9791 -3.5117 0.0409
+    cubic -3.5117 -1.8974 -1.8499 -3.4698 0.0883 -3.4698
     close
 end
 pop
-fill @g3
+push
+matrix 1 0 0 0.427192 44.4883 44.4824
+fill @g1
+path
+    move -0.0883 -3.4698
+    cubic -0.0883 -3.4698 -0.0883 3.5524 -0.0883 3.5524
+    cubic 1.4008 3.5655 3.5117 1.9791 3.5117 0.0409
+    cubic 3.5117 -1.8974 1.8499 -3.4698 -0.0883 -3.4698
+    close
+end
+pop
+end
+fill @g2
 stroke #0000004C
 width 0.9375
 roundrect 1.4062 23.9062 57.1875 30.9375 1.875
 fill none
-stroke @g4
+stroke @g3
 cap round
 join round
 opacity 0.6
@@ -590,7 +591,7 @@ path
 end
 push
 scale 0.9375 0.9375
-fill @g5
+fill @g4
 opacity 1
 path
     move 5.498 31

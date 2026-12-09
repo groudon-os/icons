@@ -1,11 +1,11 @@
 gvec 1
 canvas 64 64
 
-radial g0 50 1047.7789 4.4764
+radial g0 0 0 8.0151
     stop 0 #181818
     stop 1 #18181800
 end
-radial g1 -10.9058 -1047.8623 4.4468
+radial g1 0 0 7.9097
     stop 0 #181818
     stop 1 #18181800
 end
@@ -32,7 +32,7 @@ linear g5 34.0889 0.8667 34.0889 59.1333
     stop 0.944444 #FFFFFF28
     stop 1 #FFFFFF64
 end
-radial g6 33.9163 -19.4622 154.0977
+radial g6 0 0 156.779
     stop 0 #505050
     stop 0.26238 #2B2B2B
     stop 0.704952 #0A0A0A
@@ -63,15 +63,23 @@ end
 
 push
 translate 3 -988.3622
+push
+matrix 1 0 0 0.311912 50 1047.7789
 fill @g0
 opacity 0.4
-rect 50 1045.2789 8 5
+rect 0 -8.0151 8 16.0302
+pop
 push
 scale -1 -1
+push
+matrix 1 0 0 0.316068 -10.9058 -1047.8623
 fill @g1
-rect -11 -1050.3622 8 5
+opacity 0.4
+rect -0.0942 -7.9094 8 15.8194
+pop
 pop
 fill @g2
+opacity 0.4
 rect 11 1045.3622 39 5
 pop
 fill @g3
@@ -88,11 +96,24 @@ cap round
 join round
 opacity 1
 roundrect 8.5 1.5 49 57 2
+push
+matrix 1 0 0 0.966087 33.9163 -19.4622
 fill @g6
 stroke none
 opacity 0.9
-roundrect 11.5 4.5001 43 51 1
-fill none
+path
+    move -21.4163 24.8035
+    line 19.5837 24.8035
+    arc 1.0351 1 90 0 1 20.5837 25.8386
+    line 20.5837 76.5587
+    arc 1.0351 1 90 0 1 19.5837 77.5938
+    line -21.4163 77.5938
+    arc 1.0351 1 90 0 1 -22.4163 76.5587
+    line -22.4163 25.8386
+    arc 1.0351 1 90 0 1 -21.4163 24.8035
+    close
+end
+pop
 stroke @g7
 opacity 0.3
 rect 12.5 5.5 41 49

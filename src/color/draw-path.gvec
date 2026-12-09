@@ -1,11 +1,11 @@
 gvec 1
 canvas 24 24
 
-linear g0 13.3058 4.9056 19.9944 8.5702
+linear g0 13.3058 4.9056 20.1017 8.359
     stop 0 #8CD5FF
     stop 1 #3689E6
 end
-linear g1 14.4614 10.5295 17.3266 12.397
+linear g1 14.4614 10.5295 17.3139 12.4162
     stop 0 #FFF394
     stop 1 #F9C440
 end

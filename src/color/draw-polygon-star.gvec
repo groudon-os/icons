@@ -11,7 +11,7 @@ linear g1 10.3354 2.8527 10.3354 13.7228
     stop 1 #FFFFFF17
     stop 1 #FFFFFF3A
 end
-radial g2 12.4993 20.0005 5.6069
+radial g2 0 0 10.4773
     stop 0 #000000
     stop 1 #00000000
 end
@@ -50,10 +50,13 @@ path
     line 15.8392 6.9201
     close
 end
+push
+matrix 1 0 0 0.286384 12.4993 20.0005
 fill @g2
 stroke none
 opacity 0.1833
-ellipse 12.4993 20.0005 10.4773 3.0005
+circle 0 0.0002 10.4773
+pop
 fill @g3
 stroke #7239B380
 join round

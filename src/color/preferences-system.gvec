@@ -1,7 +1,7 @@
 gvec 1
 canvas 48 48
 
-radial g0 24 42.2267 8.4611
+radial g0 0 0 15
     stop 0 #3D3D3D
     stop 0.5 #6868687F
     stop 1 #68686800
@@ -23,13 +23,16 @@ linear g3 22.453 4.1025 22.453 44.1058
     stop 1 #FFFFFF64
 end
 
+push
+matrix 1 0 0 0.318182 24 42.2267
 fill @g0
 path
-    move 39 42.2267
-    arc 15 4.7727 0 1 1 9 42.2267
-    arc 15 4.7727 0 1 1 39 42.2267
+    move 15 0.0001
+    arc 15 15 0 1 1 -15 0.0001
+    arc 15 15 0 1 1 15 0.0001
     close
 end
+pop
 fill @g1
 stroke #00000080
 path

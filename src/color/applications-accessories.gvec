@@ -6,39 +6,35 @@ linear g0 23.2295 97.0075 23.2295 105.9897
     stop 0.5 #000000
     stop 1 #00000000
 end
-radial g1 43.1054 101.4457 5.7694
+radial g1 0 0 7.6829
     stop 0 #000000
     stop 1 #00000000
 end
-radial g2 11.0363 101.4457 5.7694
-    stop 0 #000000
-    stop 1 #00000000
-end
-linear g3 19.493 7 19.978 55.894
+linear g2 19.493 7 19.978 55.894
     stop 0 #E7C591
     stop 1 #CFA25E
 end
-radial g4 4.9114 9.3045 12.8316
+radial g3 4.9114 9.3045 12.8316
     stop 0 #FFFFFF
     stop 1 #FFFFFF00
 end
-linear g5 33.2025 18.3225 32.7277 30.3048
+linear g4 33.2025 18.3225 30.5208 29.7887
     stop 0 #E8E8E5
     stop 1 #F0F0F0
 end
-linear g6 25.3199 15.36 33.0452 26.1795
+linear g5 25.3199 15.36 33.9982 25.3519
     stop 0 #E2E2E2
     stop 1 #D8D8D8
 end
-linear g7 19.0102 13.4485 36.564 30.0652
+linear g6 19.0102 13.4485 38.9778 26.3211
     stop 0 #E8E8E5
     stop 1 #F0F0F0
 end
-linear g8 28.3821 23.4847 33.0452 26.1795
+linear g7 28.3821 23.4847 33.3902 25.1286
     stop 0 #E2E2E2
     stop 1 #D8D8D8
 end
-linear g9 22.225 23.843 24.19 22.861
+linear g8 22.225 23.843 24.19 22.861
     stop 0 #BABDB6
     stop 1 #EEEEEC
 end
@@ -50,24 +46,30 @@ matrix 0.92708 0 0 0.66799 -3.347 -23.8
 fill @g0
 opacity 0.4021
 rect 11.236 97.008 31.669 8.9822
+push
+matrix 1 0 0 0.563907 43.1054 101.4457
 fill @g1
 path
-    move 42.906 97.008
-    line 42.906 105.9897
-    cubic 46.2836 106.0066 51.0714 103.9774 51.0714 101.4983
-    cubic 51.0714 99.0192 47.3023 97.008 42.906 97.008
-    close
-end
-fill @g2
-path
-    move 11.236 97.008
-    line 11.236 105.9897
-    cubic 7.8584 106.0066 3.0706 103.9774 3.0706 101.4983
-    cubic 3.0706 99.0192 6.8397 97.008 11.236 97.008
+    move -0.1994 -7.8696
+    line -0.1994 8.0581
+    cubic 3.1782 8.088 7.966 4.4896 7.966 0.0933
+    cubic 7.966 -4.303 4.1969 -7.8696 -0.1994 -7.8696
     close
 end
 pop
-fill @g3
+push
+matrix 1 0 0 0.563907 11.0363 101.4457
+fill @g1
+path
+    move 0.1997 -7.8696
+    line 0.1997 8.0581
+    cubic -3.1779 8.088 -7.9657 4.4896 -7.9657 0.0933
+    cubic -7.9657 -4.303 -4.1966 -7.8696 0.1997 -7.8696
+    close
+end
+pop
+pop
+fill @g2
 winding evenodd
 path
     move 3.5 7.5
@@ -80,7 +82,7 @@ path
     close
 end
 fill none
-stroke @g4
+stroke @g3
 width 0.986
 cap square
 opacity 0.6
@@ -391,7 +393,7 @@ path
 end
 push
 translate -5 -5
-fill @g5
+fill @g4
 stroke #888A85
 width 0.9995
 cap round
@@ -408,7 +410,7 @@ path
     line 31.4191 8.5128
     close
 end
-fill @g6
+fill @g5
 stroke none
 path
     move 32.309 10.263
@@ -431,7 +433,7 @@ stroke #A10705
 width 0.4178
 polygon 297.04 12.3 297.04 12.3 296.4 13.385 295.13 14.719 294.73 13.673 295.75 11.96
 pop
-fill @g7
+fill @g6
 stroke #888A85
 path
     move 19.773 13.963
@@ -443,7 +445,7 @@ path
     cubic 30.6451 22.9612 25.2211 18.4232 19.7731 13.9632
     close
 end
-fill @g8
+fill @g7
 stroke none
 path
     move 20.468 15.805
@@ -458,7 +460,7 @@ path
 end
 push
 matrix 0.53792 -0.25177 0.31509 0.67822 12.372 16.229
-fill @g9
+fill @g8
 path
     move 24.19 23.843
     cubic 24.1904 24.3859 23.7504 24.8262 23.2075 24.8262

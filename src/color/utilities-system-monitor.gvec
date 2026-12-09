@@ -1,55 +1,70 @@
 gvec 1
 canvas 64 64
 
-radial g0 37.993 43.5 4.1873
+radial g0 0 0 5.0095
     stop 0 #181818
     stop 1 #18181800
 end
-radial g1 -10.007 -43.5 4.1873
-    stop 0 #181818
-    stop 1 #18181800
-end
-linear g2 25.0581 47.0277 25.0581 39.9994
+linear g1 25.0581 47.0277 25.0581 39.9994
     stop 0 #18181800
     stop 0.5 #181818
     stop 1 #18181800
 end
-radial g3 33.172 -24.7466 92.3966
+radial g2 0 0 102.3761
     stop 0 #1D1D34
     stop 0.355034 #1D1D34
     stop 1 #1B3545
 end
-linear g4 29 33.1331 29 53.1799
+linear g3 29 33.1331 29 53.1799
     stop 0 #00547B
     stop 1 #11415B00
 end
-linear g5 32.2415 43.368 32.2415 15.493
+linear g4 32.2415 43.368 32.2415 15.493
     stop 0 #5C86C9
     stop 1 #70FCC5
 end
-linear g6 32 6.0167 32 57.9848
+linear g5 32 6.0167 32 57.9848
     stop 0 #FFFFFF
     stop 0.034875 #FFFFFF3C
     stop 0.962163 #FFFFFF28
     stop 1 #FFFFFF64
 end
 
-push
+layer 0 0 64 64 0.5
 matrix 1.57895 0 0 0.714286 -5.8948 28.4286
+push
+matrix 1 0 0 0.698678 37.993 43.5
 fill @g0
-opacity 0.5
-rect 38 40 5 7
+rect 0.007 -5.0095 5 10.0189
+pop
 push
 scale -1 -1
-fill @g1
-rect -10 -47 5 7
+push
+matrix 1 0 0 0.698678 -10.007 -43.5
+fill @g0
+rect 0.007 -5.0095 5 10.0189
 pop
-fill @g2
+pop
+fill @g1
 rect 10 40 28 7
+end
+push
+matrix 1 0 0 0.814544 33.172 -24.7466
+fill @g2
+path
+    move -25.672 35.9055
+    line 23.328 35.9055
+    arc 3.683 3 90 0 1 26.328 39.5885
+    line 26.328 99.7449
+    arc 3.683 3 90 0 1 23.328 103.4279
+    line -25.672 103.4279
+    arc 3.683 3 90 0 1 -28.672 99.7449
+    line -28.672 39.5885
+    arc 3.683 3 90 0 1 -25.672 35.9055
+    close
+end
 pop
 fill @g3
-roundrect 4.5 4.5 55 55 3
-fill @g4
 winding evenodd
 path
     move 28.1582 15.9922
@@ -99,7 +114,7 @@ path
     cubic 54.2972 34.2912 54.9804 35.2788 56.0155 36.31
     cubic 56.0155 36.31 57.7403 37.7517 59.5 37.7517
 end
-stroke @g5
+stroke @g4
 opacity 1
 path
     move 4.5 36.5556
@@ -123,6 +138,6 @@ stroke #000000
 cap round
 opacity 0.5
 roundrect 4.5 4.5 55 55 3
-stroke @g6
+stroke @g5
 opacity 0.3
 roundrect 5.5 5.4288 53 53.1425 2

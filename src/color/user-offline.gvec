@@ -1,7 +1,7 @@
 gvec 1
 canvas 24 24
 
-radial g0 12 18 6
+radial g0 0 0 9
     stop 0 #000000
     stop 1 #00000000
 end
@@ -16,18 +16,19 @@ linear g2 12 6.0001 12 17.0003
     stop 1 #FFFFFF64
 end
 
+push
+matrix 1 0 0 0.444444 12 18
 fill @g0
 winding evenodd
 opacity 0.1412
 path
-    move 3 18
-    arc 9 4 0 1 1 21 18
-    arc 9 4 0 0 1 3 18
+    move -9 0
+    arc 9 9 90 1 1 9 0
+    arc 9 9 90 0 1 -9 0
     close
 end
+pop
 fill @g1
-winding nonzero
-opacity 1
 path
     move 8.5 4.5
     cubic 5.176 4.5 2.5 7.176 2.5 10.5

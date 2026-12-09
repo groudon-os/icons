@@ -5,13 +5,13 @@ linear g0 27.2919 11.1005 27.2919 36.1316
     stop 0 #64BAFF
     stop 1 #3689E6
 end
-linear g1 12.866 20.3216 23.1646 34.6474
+linear g1 12.866 20.3216 22.0413 35.334
     stop 0 #FFFFFF
     stop 0 #FFFFFF3C
     stop 0.539192 #FFFFFF28
     stop 1 #FFFFFF64
 end
-linear g2 30.0535 20.3216 40.1861 34.6474
+linear g2 30.0535 20.3216 39.2961 35.2003
     stop 0 #FFFFFF
     stop 0 #FFFFFF3C
     stop 0.539192 #FFFFFF28

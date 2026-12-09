@@ -1,7 +1,7 @@
 gvec 1
 canvas 48 48
 
-linear g0 12.5091 2.5096 26.6747 17.0194
+linear g0 12.5091 2.5096 28.5029 14.6011
     stop 0 #CAD0C6
     stop 0.5 #EAECE9
     stop 1 #C5CBC0
@@ -18,51 +18,47 @@ radial g3 18.0312 6.2807 3.182
     stop 0 #FFFFFF
     stop 1 #FFFFFF00
 end
-radial g4 37.494 44.25 3.185
+radial g4 0 0 4.5085
     stop 0 #181818
     stop 1 #18181800
 end
-radial g5 -10.5064 -44.25 3.185
-    stop 0 #181818
-    stop 1 #18181800
-end
-linear g6 25.0205 46.5178 25.0205 41.9996
+linear g5 25.0205 46.5178 25.0205 41.9996
     stop 0 #18181800
     stop 0.5 #181818
     stop 1 #18181800
 end
-radial g7 24 24.5625 28.069
+radial g6 0 0 33.7056
     stop 0 #F2E0C4
     stop 0.764706 #E5AF5B
     stop 1 #AF6900
 end
-linear g8 12.6667 44 12.6667 22.9998
+linear g7 12.6667 44 12.6667 22.9998
     stop 0 #D88F22
     stop 1 #D88F2200
 end
-linear g9 36.6667 44 36.6667 22.9998
+linear g8 36.6667 44 36.6667 22.9998
     stop 0 #D88F22
     stop 1 #D88F2200
 end
-linear g10 11.0001 -22.9998 11.0001 -44
+linear g9 11.0001 -22.9998 11.0001 -44
     stop 0 #FFFFFF
     stop 1 #FFFFFF00
 end
-linear g11 38.0003 -22.9998 38.0003 -44
+linear g10 38.0003 -22.9998 38.0003 -44
     stop 0 #FFFFFF
     stop 1 #FFFFFF00
 end
-linear g12 32.809 24.0306 32.809 42.6779
+linear g11 32.809 24.0306 32.809 42.6779
     stop 0 #FFFFFF
     stop 0.032521 #FFFFFF3C
     stop 0.985585 #FFFFFF28
     stop 1 #FFFFFF64
 end
-linear g13 37.1482 26.4999 9.7808 26.4999
+linear g12 37.1482 26.4999 9.7808 26.4999
     stop 0 #000000
     stop 1 #00000000
 end
-linear g14 37.1482 25.4999 9.7808 25.4999
+linear g13 37.1482 25.4999 9.7808 25.4999
     stop 0 #FFFFFF
     stop 1 #FFFFFF00
 end
@@ -158,36 +154,60 @@ path
     line 17.3415 23.729
     close
 end
+push
+matrix 1 0 0 0.499056 37.494 44.25
 fill @g4
 stroke none
 winding nonzero
 opacity 0.3
-rect 37.5003 42 4.5 4.5
+rect 0.0063 -4.5086 4.5 9.0171
+pop
 push
 scale -1 -1
-fill @g5
-rect -10.5001 -46.5 4.5 4.5
+push
+matrix 1 0 0 0.499056 -10.5064 -44.25
+fill @g4
+stroke none
+winding nonzero
+opacity 0.3
+rect 0.0063 -4.5085 4.5 9.0171
 pop
-fill @g6
+pop
+fill @g5
+stroke none
+winding nonzero
+opacity 0.3
 rect 10.5001 42 27.0002 4.5
-fill @g7
+push
+matrix 1 0 0 0.693505 24 24.5625
+fill @g6
 opacity 1
-roundrect 8.5 22.5 31 22 1
-fill @g8
+path
+    move -14.5 -2.974
+    line 14.5 -2.974
+    arc 1.442 1 90 0 1 15.5 -1.5321
+    line 15.5 27.3069
+    arc 1.442 1 90 0 1 14.5 28.7489
+    line -14.5 28.7489
+    arc 1.442 1 90 0 1 -15.5 27.3069
+    line -15.5 -1.5321
+    arc 1.442 1 90 0 1 -14.5 -2.974
+    close
+end
+pop
+fill @g7
 opacity 0.5
 roundrect 11 22.9998 2 21.0002 1
-fill @g9
+fill @g8
 roundrect 35 22.9998 2 21.0002 1
 push
 scale 1 -1
-fill @g10
+fill @g9
 path
     move 10.5001 -44
-    line 10.5001 -44
     arc 0.75 1 0 0 1 11.2501 -43
     line 11.2501 -23.9998
     arc 0.75 1 0 0 1 10.5001 -22.9998
-    line 10.5001 -22.9998
     arc 0.75 1 0 0 1 9.7501 -23.9998
     line 9.7501 -43
     arc 0.75 1 0 0 1 10.5001 -44
@@ -196,14 +216,12 @@ end
 pop
 push
 scale 1 -1
-fill @g11
+fill @g10
 path
     move 37.5003 -44
-    line 37.5003 -44
     arc 0.75 1 0 0 1 38.2503 -43
     line 38.2503 -23.9998
     arc 0.75 1 0 0 1 37.5003 -22.9998
-    line 37.5003 -22.9998
     arc 0.75 1 0 0 1 36.7503 -23.9998
     line 36.7503 -43
     arc 0.75 1 0 0 1 37.5003 -44
@@ -211,14 +229,14 @@ path
 end
 pop
 fill none
-stroke @g12
+stroke @g11
 join round
 rect 9.5 23.5 29 20
 stroke #000000
 join miter
 opacity 0.3
 roundrect 8.5 22.5 31 22 1
-stroke @g13
+stroke @g12
 opacity 0.05
 path
     move 10.7144 26.4999
@@ -234,7 +252,7 @@ path
     move 10.7144 41.5
     line 36.2146 41.5
 end
-stroke @g14
+stroke @g13
 opacity 0.2
 path
     move 10.7144 25.4999

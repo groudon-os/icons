@@ -1,11 +1,11 @@
 gvec 1
 canvas 64 64
 
-radial g0 32 56.9983 12.9615
+radial g0 0 0 24
     stop 0 #000000
     stop 1 #00000000
 end
-radial g1 32 58.9988 8.9442
+radial g1 0 0 16
     stop 0 #000000
     stop 1 #00000000
 end
@@ -27,7 +27,7 @@ linear g4 32.0846 2.319 32.0846 60.8083
     stop 0.839543 #FFFFFF
     stop 1 #FFFFFF00
 end
-linear g5 48.3835 55.8729 8.1542 15.6121
+linear g5 48.3835 55.8729 8.1592 15.6071
     stop 0 #FFFFFF00
     stop 0.143185 #FFFFFFD9
     stop 0.345911 #FFFFFF20
@@ -57,7 +57,7 @@ radial g9 13.974 22.6558 3.6353
     stop 0 #FFFFFF
     stop 1 #FFFFFF00
 end
-linear g10 61.6426 5.0454 13.6535 56.9915
+linear g10 61.6426 5.0454 13.66 56.9974
     stop 0 #FFFFFF00
     stop 0.143185 #FFFFFFD9
     stop 0.345911 #FFFFFF20
@@ -70,7 +70,7 @@ radial g11 25.1768 43.2948 3.6353
     stop 0 #FFFFFF
     stop 1 #FFFFFF00
 end
-linear g12 -21.8496 59.7322 26.1395 7.7861
+linear g12 -21.8496 59.7322 26.133 7.7802
     stop 0 #FFFFFF00
     stop 0.143185 #FFFFFFD9
     stop 0.345911 #FFFFFF20
@@ -79,7 +79,7 @@ linear g12 -21.8496 59.7322 26.1395 7.7861
     stop 0.808973 #FFFFFF3A
     stop 1 #FFFFFF00
 end
-linear g13 62.9576 38.2951 21.5238 59.0109
+linear g13 62.9576 38.2951 21.5259 59.015
     stop 0 #FFFFFF00
     stop 0.448459 #FFFFFF46
     stop 0.549726 #FFFFFF
@@ -87,24 +87,29 @@ linear g13 62.9576 38.2951 21.5238 59.0109
     stop 1 #FFFFFF00
 end
 
+push
+matrix 1 0 0 0.291667 32 56.9983
 fill @g0
 opacity 0.2
 path
-    move 56 56.9999
-    arc 24 6.9986 0 1 1 8 56.9999
-    arc 24 6.9986 0 1 1 56 56.9999
+    move 24 0.0054
+    arc 24 23.9951 0 1 1 -24 0.0054
+    arc 24 23.9951 0 1 1 24 0.0054
     close
 end
+pop
+push
+matrix 1 0 0 0.312494 32 58.9988
 fill @g1
 opacity 0.4
 path
-    move 48 58.9999
-    arc 16 4.9989 0 1 1 16 58.9999
-    arc 16 4.9989 0 1 1 48 58.9999
+    move 16 0.0034
+    arc 16 15.9967 0 1 1 -16 0.0034
+    arc 16 15.9967 0 1 1 16 0.0034
     close
 end
+pop
 fill @g2
-opacity 1
 path
     move 61.4999 32
     cubic 61.4999 15.7229 48.277 2.5 31.9999 2.5

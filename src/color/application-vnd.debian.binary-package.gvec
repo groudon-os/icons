@@ -1,7 +1,7 @@
 gvec 1
 canvas 64 64
 
-radial g0 -7.5005 -54 6.3337
+radial g0 0 0 8
     stop 0 #000000
     stop 1 #00000000
 end
@@ -10,35 +10,31 @@ linear g1 19.3326 61.9993 19.3326 45.9993
     stop 0.5 #000000
     stop 1 #00000000
 end
-radial g2 56.5013 -54 6.3337
-    stop 0 #000000
-    stop 1 #00000000
-end
-linear g3 45.5467 -0.2478 45.5467 19.4684
+linear g2 45.5467 -0.2478 45.5467 19.4684
     stop 0 #FAFAFA
     stop 1 #D4D4D4
 end
-linear g4 45.5467 14.9801 45.5467 58.7067
+linear g3 45.5467 14.9801 45.5467 58.7067
     stop 0 #FAFAFA
     stop 1 #D4D4D4
 end
-linear g5 31.882 40.9418 65.314 65.0291
+linear g4 31.882 40.9418 63.0344 67.6845
     stop 0 #FFFFFF00
     stop 1 #FFFFFF00
 end
-linear g6 32 15 32 58
+linear g5 32 15 32 58
     stop 0 #FFFFFF
     stop 0.093023 #FFFFFF3C
     stop 0.906977 #FFFFFF28
     stop 1 #FFFFFF64
 end
-linear g7 33.5557 6.1226 33.5557 30.0355
+linear g6 33.5557 6.1226 33.5557 30.0355
     stop 0 #FFFFFF
     stop 0.114195 #FFFFFF3C
     stop 0.938966 #FFFFFF28
     stop 1 #FFFFFF64
 end
-linear g8 32.8425 20.3747 32.8425 1.372
+linear g7 32.8425 20.3747 32.8425 1.372
     stop 0 #FFFFFF
     stop 0.281477 #FFFFFF
     stop 0.33052 #FFFFFFA4
@@ -47,19 +43,25 @@ end
 
 push
 scale -1 -1
+push
+matrix 0.626804 0 0 1 -7.5005 -54
 fill @g0
 opacity 0.4
-rect -7.5 -62 5 16
+rect 0.0008 -8 7.977 16
+pop
 pop
 fill @g1
 opacity 0.4
 rect 7.5 46 49 16
 push
 scale 1 -1
-fill @g2
-rect 56.5 -62 5 16
+push
+matrix 0.626804 0 0 1 56.5013 -54
+fill @g0
+rect -0.0021 -8 7.977 16
 pop
-fill @g3
+pop
+fill @g2
 opacity 1
 path
     move 14.4797 4.5
@@ -72,7 +74,7 @@ path
     cubic 54.0888 6.481 52.8037 4.5 49.4797 4.5
     close
 end
-fill @g4
+fill @g3
 path
     move 10.5 14
     cubic 8 14 4.5 16.179 4.5 21.5
@@ -97,7 +99,7 @@ path
     close
 end
 fill none
-stroke @g5
+stroke @g4
 width 0.742
 opacity 0.505
 path
@@ -114,7 +116,7 @@ path
     cubic 9.8605 13.857 10.9935 12.839 13.1455 12.839
     close
 end
-stroke @g6
+stroke @g5
 width 1
 cap round
 join round
@@ -137,7 +139,7 @@ path
     cubic 54.0888 6.481 52.8037 4.5 49.4797 4.5
     close
 end
-stroke @g7
+stroke @g6
 path
     move 57.1281 15.5
     line 54.5449 9.9004
@@ -149,7 +151,7 @@ path
     line 9.4219 9.8887
     line 6.8118 15.5
 end
-fill @g8
+fill @g7
 stroke none
 opacity 0.6
 path
@@ -164,10 +166,10 @@ path
     line 29 14
     close
 end
-push
+layer 0 0 64 64 0.15
 matrix 0.331263 0 0 0.331204 34.7652 39.5442
 fill #D70751
-opacity 0.15
+opacity 1
 path
     move -1.2744 -1.099
     cubic -2.7684 -1.079 -0.9934 -0.331 0.9576 -0.03
@@ -331,7 +333,7 @@ path
     cubic -44.0354 -20.899 -43.9514 -21.761 -43.7724 -22.594
     cubic -45.0654 -20.94 -44.3684 -20.587 -44.5044 -19.462
 end
-pop
+end
 push
 matrix 0.331263 0 0 0.331204 34.7652 39.1442
 fill #D70751

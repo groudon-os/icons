@@ -1,7 +1,7 @@
 gvec 1
 canvas 64 64
 
-radial g0 8.6332 44.4706 4.214
+radial g0 0 0 7.363
     stop 0 #000000
     stop 1 #00000000
 end
@@ -10,55 +10,56 @@ linear g1 20.3185 42 20.3185 47
     stop 0.5 #000000
     stop 1 #00000000
 end
-radial g2 39.3668 44.4706 4.214
+linear g2 28.3893 9 27.9239 6
     stop 0 #000000
     stop 1 #00000000
 end
-linear g3 28.3893 9 27.9239 6
-    stop 0 #000000
-    stop 1 #00000000
-end
-radial g4 32.0001 -32.3674 48.9892
+radial g3 0 0 66.7509
     stop 0 #F4F4F4
     stop 1 #D0D0D0
 end
-linear g5 32 26.99 32 56.9449
+linear g4 32 26.99 32 56.9449
     stop 0 #FFFFFF
     stop 0.2 #FFFFFF3C
     stop 0.8 #FFFFFF28
     stop 1 #FFFFFF64
 end
-linear g6 -52 -44.5 -47 -44.5
+linear g5 -52 -44.5 -47 -44.5
     stop 0 #F44336
     stop 1 #C6180B
 end
 
-push
+layer 0 0 64 64 0.3
 matrix 1.333333 0 0 1.333333 -0.0003 -1.9997
+push
+matrix 1 0 0 0.327554 8.6332 44.4706
 fill @g0
-opacity 0.3
 path
-    move 8.8251 42.0002
-    cubic 8.8251 42.0002 8.8251 46.9999 8.8251 46.9999
-    cubic 5.5883 47.0093 1 45.8797 1 44.4997
-    cubic 1 43.1197 4.6121 42.0002 8.8251 42.0002
-    line 8.8251 42.0002
-    close
-end
-fill @g1
-rect 8.8251 42 30.3497 5
-fill @g2
-path
-    move 39.1749 42.0002
-    cubic 39.1749 42.0002 39.1749 46.9999 39.1749 46.9999
-    cubic 42.4117 47.0093 47 45.8797 47 44.4997
-    cubic 47 43.1197 43.3879 42.0002 39.1749 42.0002
-    line 39.1749 42.0002
+    move 0.1919 -7.5421
+    cubic 0.1919 -7.5421 0.1919 7.7218 0.1919 7.7218
+    cubic -3.0449 7.7505 -7.6332 4.3019 -7.6332 0.0889
+    cubic -7.6332 -4.1242 -4.0211 -7.542 0.1919 -7.5421
+    line 0.1919 -7.5421
     close
 end
 pop
+fill @g1
+rect 8.8251 42 30.3497 5
+push
+matrix 1 0 0 0.327554 39.3668 44.4706
+fill @g0
+path
+    move -0.1919 -7.5421
+    cubic -0.1919 -7.5421 -0.1919 7.7218 -0.1919 7.7218
+    cubic 3.0449 7.7505 7.6332 4.3019 7.6332 0.0889
+    cubic 7.6332 -4.1242 4.0211 -7.542 -0.1919 -7.5421
+    line -0.1919 -7.5421
+    close
+end
+pop
+end
 fill none
-stroke @g3
+stroke @g2
 path
     move 28.3893 28
     cubic 28.3893 26.8507 28.5398 23.638 28.5251 22.5078
@@ -68,9 +69,23 @@ path
 end
 push
 scale 1 -1
-fill @g4
+push
+matrix 1 0 0 0.538625 32.0001 -32.3674
+fill @g3
 stroke none
-roundrect 5 -56.9674 54 30 1.5
+path
+    move -25.5001 -45.6719
+    line 25.4999 -45.6719
+    arc 2.7849 1.5 90 0 1 26.9999 -42.8871
+    line 26.9999 7.2406
+    arc 2.7849 1.5 90 0 1 25.4999 10.0255
+    line -25.5001 10.0255
+    arc 2.7849 1.5 90 0 1 -27.0001 7.2406
+    line -27.0001 -42.8871
+    arc 2.7849 1.5 90 0 1 -25.5001 -45.6719
+    close
+end
+pop
 pop
 stroke #000000
 cap round
@@ -82,7 +97,7 @@ stroke none
 opacity 0.3
 roundrect 7 32 50 23 1
 fill none
-stroke @g5
+stroke @g4
 opacity 1
 roundrect 5.5 27.3841 53 29.1667 1
 fill #575757
@@ -166,7 +181,7 @@ path
 end
 push
 matrix 0 -1 -1 0 0 0
-fill @g6
+fill @g5
 circle -49.5 -44.5 2.5
 pop
 fill #000000
@@ -256,7 +271,7 @@ path
 end
 push
 matrix 0 -1 -1 0 0 0
-fill @g6
+fill @g5
 circle -49.5 -44.5 2.5
 pop
 fill #000000

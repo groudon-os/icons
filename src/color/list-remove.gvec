@@ -11,7 +11,7 @@ linear g1 25.7794 21 25.7794 27
     stop 1 #FFFFFF28
     stop 1 #FFFFFF64
 end
-radial g2 24.0369 38.002 9.5286
+radial g2 0 0 18.974
     stop 0 #000000
     stop 1 #00000000
 end
@@ -42,13 +42,16 @@ path
     line 38.5 27.4745
     close
 end
+push
+matrix 1 0 0 0.252196 24.0369 38.002
 fill @g2
 stroke none
 winding evenodd
 opacity 0.1
 path
-    move 43.0109 38.002
-    arc 18.974 4.7852 0 1 0 5.0629 38.002
-    arc 18.974 4.7852 0 0 0 43.0109 38.002
+    move 18.974 -0.0001
+    arc 18.974 18.974 90 1 0 -18.974 -0.0001
+    arc 18.974 18.974 90 0 0 18.974 -0.0001
     close
 end
+pop

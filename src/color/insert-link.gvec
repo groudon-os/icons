@@ -1,12 +1,12 @@
 gvec 1
 canvas 48 48
 
-radial g0 12 42.2273 5.9829
+radial g0 0 0 7.5
     stop 0 #3D3D3D
     stop 0.5 #6868687F
     stop 1 #68686800
 end
-radial g1 36.884 27.0665 31.0195
+radial g1 0 0 32.3538
     stop 0 #CDF87E
     stop 0.26238 #A2E34F
     stop 0.66094 #68B723
@@ -37,31 +37,37 @@ linear g6 66 40.125 77 40.125
     stop 1 #FFFFFF
 end
 
+push
+matrix 1 0 0 0.636364 12 42.2273
 fill @g0
 path
-    move 19.5 42.2273
-    arc 7.5 4.7727 0 1 1 4.5 42.2273
-    arc 7.5 4.7727 0 1 1 19.5 42.2273
+    move 7.5 0
+    arc 7.5 7.5 0 1 1 -7.5 0
+    arc 7.5 7.5 0 1 1 7.5 0
     close
 end
+pop
 push
 translate 0.0073 -0.0073
+push
+matrix 1 0 0 0.919223 36.884 27.0665
 fill @g1
 path
-    move 33.5 33.5
-    line 33.5 27.4726
-    line 40.5 27.4726
-    line 40.5 33.5
-    line 46.5073 33.5
-    line 46.5073 40.5
-    line 40.5 40.5
-    line 40.5 46.5073
-    line 33.5 46.5073
-    line 33.5 40.5
-    line 27.4927 40.5
-    line 27.4927 33.5
+    move -3.384 6.9988
+    line -3.384 0.4418
+    line 3.616 0.4418
+    line 3.616 6.9988
+    line 9.6233 6.9988
+    line 9.6233 14.614
+    line 3.616 14.614
+    line 3.616 21.1492
+    line -3.384 21.1492
+    line -3.384 14.614
+    line -9.3913 14.614
+    line -9.3913 6.9988
     close
 end
+pop
 fill none
 stroke @g2
 opacity 0.5
@@ -236,11 +242,9 @@ path
     move 65 38.25
     line 80.5 38.25
     arc 2.25 1.875 0 0 1 82.75 40.125
-    line 82.75 40.125
     arc 2.25 1.875 0 0 1 80.5 42
     line 65 42
     arc 2.25 1.875 0 0 1 62.75 40.125
-    line 62.75 40.125
     arc 2.25 1.875 0 0 1 65 38.25
     close
 end
@@ -251,11 +255,9 @@ path
     move 65 38.25
     line 80.5 38.25
     arc 2.25 1.875 0 0 1 82.75 40.125
-    line 82.75 40.125
     arc 2.25 1.875 0 0 1 80.5 42
     line 65 42
     arc 2.25 1.875 0 0 1 62.75 40.125
-    line 62.75 40.125
     arc 2.25 1.875 0 0 1 65 38.25
     close
 end

@@ -36,11 +36,9 @@ path
     move 2.253 5
     line 4.747 5
     arc 0.253 3 0 0 1 5 8
-    line 5 8
     arc 0.253 3 0 0 1 4.747 11
     line 2.253 11
     arc 0.253 3 0 0 1 2 8
-    line 2 8
     arc 0.253 3 0 0 1 2.253 5
     close
 end

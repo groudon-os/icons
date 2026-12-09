@@ -6,34 +6,30 @@ linear g0 22.2353 42.0059 22.2353 46
     stop 0.5 #000000
     stop 1 #00000000
 end
-radial g1 35 43.9982 2.8271
+radial g1 0 0 4
     stop 0 #000000
     stop 1 #00000000
 end
-radial g2 13 43.9981 2.8271
-    stop 0 #000000
-    stop 1 #00000000
-end
-linear g3 24.1248 3.0837 24.33 43.6174
+linear g2 24.1248 3.0837 24.3146 43.6175
     stop 0 #E6E6E6
     stop 1 #AFAFAF
 end
-linear g4 14.9883 43.6098 14.9883 3.4355
+linear g3 14.9883 43.6098 14.9883 3.4355
     stop 0 #808080
     stop 1 #999999
 end
-radial g5 19.0631 9.6676 12.2782
+radial g4 0 0 12.6051
     stop 0 #575757
     stop 1 #333333
 end
-linear g6 13 13 35 13
+linear g5 13 13 35 13
     stop 0 #121214
     stop 0.093291 #393E44
     stop 0.502356 #50555B
     stop 0.911422 #22272D
     stop 1 #303438
 end
-linear g7 18.7321 9.2625 19.8333 16.0875
+linear g6 18.7321 9.2625 20.4405 15.932
     stop 0 #FFFFFF46
     stop 1 #FFFFFF00
 end
@@ -42,24 +38,30 @@ fill @g0
 winding evenodd
 opacity 0.3
 rect 13 42.0059 22 3.9941
+push
+matrix 1 0 0 0.499537 35 43.9982
 fill @g1
 path
-    move 35 42
-    line 35 45.9963
-    cubic 37.205 45.9812 39 45.0985 39 44.0052
-    cubic 39 42.9119 37.205 42.0151 35 42
+    move 0 -4.0001
+    line 0 3.9999
+    cubic 2.205 3.9697 4 2.2027 4 0.014
+    cubic 4 -2.1746 2.205 -3.9699 0 -4.0001
     close
 end
-fill @g2
+pop
+push
+matrix 1 0 0 0.499537 13 43.9981
+fill @g1
 path
-    move 13 42
-    line 13 45.9963
-    cubic 10.795 45.9812 9 45.0985 9 44.0052
-    cubic 9 42.9119 10.795 42.0151 13 42
+    move 0 -3.9999
+    line 0 4.0001
+    cubic -2.205 3.9699 -4 2.2029 -4 0.0142
+    cubic -4 -2.1744 -2.205 -3.9697 0 -3.9999
     close
 end
-fill @g3
-stroke @g4
+pop
+fill @g2
+stroke @g3
 width 1.0436
 cap round
 join round
@@ -85,8 +87,14 @@ path
     close
 end
 pop
-fill @g5
-stroke @g6
+push
+matrix 1 0 0 0.9488 19.0631 9.6676
+fill @g4
+stroke none
+rect -5.5887 -4.4194 21.0511 15.8633
+pop
+fill none
+stroke @g5
 width 0.9489
 rect 13.4744 5.4744 21.0511 15.0511
 fill #FFFFFF
@@ -108,7 +116,7 @@ path
     line 24 28.107
     close
 end
-fill @g7
+fill @g6
 stroke none
 winding nonzero
 path

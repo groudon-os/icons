@@ -1,7 +1,7 @@
 gvec 1
 canvas 64 64
 
-radial g0 32 52 19.2873
+radial g0 0 0 31
     stop 0 #000000
     stop 1 #00000000
 end
@@ -20,23 +20,24 @@ linear g3 34.8891 2.0038 34.8891 59.0976
     stop 1 #FFFFFF64
 end
 
+push
+matrix 1 0 0 0.387097 32 52
 fill @g0
 winding evenodd
 opacity 0.3
 path
-    move 63 52
-    cubic 63 58.6274 49.1208 64 32 64
-    cubic 14.8792 64 1 58.6274 1 52
-    cubic 1 45.3726 14.8792 40 32 40
-    cubic 49.1208 40 63 45.3726 63 52
+    move 31 0
+    cubic 31 17.1208 17.1208 31 0 31
+    cubic -17.1208 31 -31 17.1208 -31 0
+    cubic -31 -17.1209 -17.1208 -31.0001 0 -31.0001
+    cubic 17.1208 -31.0001 31 -17.1209 31 0
     close
 end
+pop
 fill @g1
 stroke #AD5F007F
 width 0.9923
 join round
-winding nonzero
-opacity 1
 path
     move 32 1.4961
     cubic 34.0587 1.4961 40.696 18.053 42.3615 19.2614

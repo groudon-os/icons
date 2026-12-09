@@ -1,54 +1,50 @@
 gvec 1
 canvas 64 64
 
-radial g0 37.993 43.5 4.1873
+radial g0 0 0 5.0095
     stop 0 #181818
     stop 1 #18181800
 end
-radial g1 -10.007 -43.5 4.1873
-    stop 0 #181818
-    stop 1 #18181800
-end
-linear g2 25.0581 47.0277 25.0581 39.9994
+linear g1 25.0581 47.0277 25.0581 39.9994
     stop 0 #18181800
     stop 0.5 #181818
     stop 1 #18181800
 end
-linear g3 34.4948 0.8592 34.5118 4.4512
+linear g2 34.4948 0.8592 34.5339 4.451
     stop 0 #EEEEEE
     stop 1 #D9D9DA
 end
-linear g4 7.5492 -0.1589 55.337 -0.1589
+linear g3 7.5492 -0.1589 55.337 -0.1589
     stop 0 #BF8A3E
     stop 1 #784700
 end
-linear g5 14.316 1.125 14.316 3.625
+linear g4 14.316 1.125 14.316 3.625
     stop 0 #EEEEEE
     stop 1 #D9D9DA
 end
-linear g6 35.8003 5.5641 35.8003 0.4229
+linear g5 35.8003 5.5641 35.8003 0.4229
     stop 0 #272727
     stop 1 #454545
 end
-radial g7 32.5 4.0673 72.3013
+radial g6 0 0 78.9208
     stop 0 #FFBC5C
     stop 1 #D17B01
 end
-linear g8 32.7425 4.2656 32.7425 59.8373
+linear g7 32.7425 4.2656 32.7425 59.8373
     stop 0 #BF8A3E
     stop 1 #784700
 end
-radial g9 35.8002 5.3215 67.5489
+radial g8 0 0 69.2232
     stop 0 #5F5F5F
     stop 0.26238 #4F4F4F
     stop 0.704952 #3B3B3B
     stop 1 #2B2B2B
 end
-linear g10 35.8 60.2051 35.8 3.6524
+linear g9 35.8 60.2051 35.8 3.6524
     stop 0 #272727
     stop 1 #454545
 end
-linear g11 32 4.7838 32 59.2162
+linear g10 32 4.7838 32 59.2162
     stop 0 #FFFFFF
     stop 0.027065 #FFFFFF3C
     stop 0.97377 #FFFFFF28
@@ -57,22 +53,27 @@ end
 
 push
 matrix 1.35 0 0 0.555556 -0.4 35.8889
-push
+layer 0.2963 -64.5999 47.4074 115.1999 0.4
 matrix 1.052632 0 0 1.285713 -1.2632 -13.4285
+push
+matrix 1 0 0 0.698678 37.993 43.5
 fill @g0
-opacity 0.4
-rect 38 40 5 7
+rect 0.007 -5.0095 5 10.0189
+pop
 push
 scale -1 -1
+push
+matrix 1 0 0 0.698678 -10.007 -43.5
+fill @g0
+rect 0.007 -5.0095 5 10.0189
+pop
+pop
 fill @g1
-rect -10 -47 5 7
+rect 10 40 28 7
+end
 pop
 fill @g2
-rect 10 40 28 7
-pop
-pop
-fill @g3
-stroke @g4
+stroke @g3
 width 1.0174
 join round
 miter 1
@@ -82,8 +83,8 @@ path
     line 13.5087 0.5087
     line 13.7484 4.4913
 end
-fill @g5
-stroke @g6
+fill @g4
+stroke @g5
 width 1
 cap round
 miter 4
@@ -95,13 +96,42 @@ path
     cubic 8.5003 0.7726 9.283 0.5 10.3076 0.5
     line 15.5003 0.5
 end
-fill @g7
-stroke @g8
+push
+matrix 1 0 0 0.839286 32.5 4.0673
+fill @g6
+stroke none
+path
+    move -21.9905 0.5269
+    line 21.9905 0.5269
+    arc 1.1915 1 90 0 1 22.9905 1.7184
+    line 22.9905 64.8446
+    arc 1.1915 1 90 0 1 21.9905 66.0361
+    line -21.9905 66.0361
+    arc 1.1915 1 90 0 1 -22.9905 64.8446
+    line -22.9905 1.7184
+    arc 1.1915 1 90 0 1 -21.9905 0.5269
+    close
+end
+pop
+fill none
+stroke @g7
 width 1.019
 miter 1
 roundrect 9.5095 4.5095 45.981 54.981 1
-fill @g9
-stroke @g10
+push
+matrix 1 0 0 0.952211 35.8002 5.3215
+fill @g8
+stroke none
+path
+    move -20.3002 -0.8628
+    cubic -20.3002 -0.8628 -20.3002 39.3005 -20.3002 56.8976
+    line -25.9002 56.8976
+    cubic -26.6994 56.8976 -27.3002 56.2862 -27.3002 55.4888
+    line -27.3002 -0.8628
+    close
+end
+pop
+stroke @g9
 width 1
 miter 4
 path
@@ -112,8 +142,7 @@ path
     line 8.5 4.5
     close
 end
-fill none
-stroke @g11
+stroke @g10
 opacity 0.5
 rect 9.5 5.5 45 53
 fill #000000

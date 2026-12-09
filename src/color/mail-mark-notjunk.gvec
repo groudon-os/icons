@@ -6,19 +6,15 @@ linear g0 16.032 27.6105 16.032 30
     stop 0.5 #000000
     stop 1 #00000000
 end
-radial g1 -11.1778 -28.8053 1.7028
+radial g1 0 0 2.4271
     stop 0 #000000
     stop 1 #00000000
 end
-radial g2 20.8861 28.8053 1.7028
-    stop 0 #000000
-    stop 1 #00000000
-end
-linear g3 11.27 -14.4026 10.73 24.4026
+linear g2 11.27 -14.4026 10.73 24.4026
     stop 0 #D4D4D4
     stop 1 #ABACAE
 end
-linear g4 10.2347 -13.4212 9.7228 23.3664
+linear g3 10.2347 -13.4212 9.7228 23.3664
     stop 0 #FFFFFF
     stop 0.222222 #FFFFFF3C
     stop 0.833333 #FFFFFF28
@@ -32,16 +28,28 @@ opacity 0.2
 rect 11.1778 27.6105 9.7082 2.3895
 push
 scale -1 -1
+push
+matrix 1 0 0 0.492257 -11.1778 -28.8053
 fill @g1
-rect -11.1778 -30 2.4271 2.3895
+rect 0 -2.427 2.4271 4.8541
 pop
-fill @g2
+pop
+push
+matrix 1 -0.000001 -0.000001 0.492256 20.8861 28.8053
+fill @g1
 opacity 0.22
-rect 20.8861 27.6105 2.4271 2.3895
+path
+    move 0 -2.4271
+    line 2.427 -2.4271
+    line 2.427 2.427
+    line 0 2.427
+    close
+end
+pop
 pop
 push
 matrix 0.97906 -0.013623 0.013623 0.97906 13.1622 19.2546
-fill @g3
+fill @g2
 path
     move 19 25
     line 2.5147 24.799
@@ -92,7 +100,7 @@ end
 push
 matrix 0.928871 -0.012922 0.012925 0.928662 13.7184 19.5021
 fill none
-stroke @g4
+stroke @g3
 width 1.0766
 cap square
 opacity 0.507

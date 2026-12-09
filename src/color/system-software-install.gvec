@@ -85,15 +85,11 @@ linear g15 40.5 45 40.5 60
     stop 0.9 #FFFFFF38
     stop 1 #FFFFFF81
 end
-radial g16 53.9916 59 3.8766
+radial g16 0 0 6.0114
     stop 0 #181818
     stop 1 #18181800
 end
-radial g17 -10.0084 -59 3.8766
-    stop 0 #181818
-    stop 1 #18181800
-end
-linear g18 33.6627 61.5198 33.6627 56.4996
+linear g17 33.6627 61.5198 33.6627 56.4996
     stop 0 #18181800
     stop 0.5 #181818
     stop 1 #18181800
@@ -317,13 +313,21 @@ fill #666666
 stroke none
 circle 17.5 51.5 1.5
 circle 40.5 51.5 1.5
+push
+matrix 1 0 0 0.41588 53.9916 59
 fill @g16
 opacity 0.6
-rect 54 56.5 6 5
+rect 0.0084 -6.0113 6 12.0227
+pop
 push
 scale -1 -1
-fill @g17
-rect -10 -61.5 6 5
+push
+matrix 1 0 0 0.41588 -10.0084 -59
+fill @g16
+opacity 0.6
+rect 0.0084 -6.0113 6 12.0227
 pop
-fill @g18
+pop
+fill @g17
+opacity 0.6
 rect 10 56.5 44 5

@@ -1,11 +1,11 @@
 gvec 1
 canvas 64 64
 
-radial g0 32 57.0002 12.9615
+radial g0 0 0 24
     stop 0 #000000
     stop 1 #00000000
 end
-radial g1 32 59.0006 8.9442
+radial g1 0 0 16
     stop 0 #000000
     stop 1 #00000000
 end
@@ -51,7 +51,7 @@ linear g10 223.1849 150.5454 223.1849 209.2449
     stop 0.834566 #FFFFFF28
     stop 1 #FFFFFF64
 end
-radial g11 225.0706 173.1118 11.0417
+radial g11 0 0 12.915
     stop 0 #6D6D6D
     stop 0.852029 #272727
     stop 1 #000000
@@ -71,22 +71,28 @@ push
 translate -192 -149
 push
 translate 192 147.9982
+push
+matrix 1 0 0 0.291667 32 57.0002
 fill @g0
 opacity 0.2
 path
-    move 56 57.0017
-    arc 24 6.9986 0 1 1 8 57.0017
-    arc 24 6.9986 0 1 1 56 57.0017
+    move 24 0.0051
+    arc 24 23.9951 0 1 1 -24 0.0051
+    arc 24 23.9951 0 1 1 24 0.0051
     close
 end
+pop
+push
+matrix 1 0 0 0.312494 32 59.0006
 fill @g1
 opacity 0.4
 path
-    move 48 59.0017
-    arc 16 4.9989 0 1 1 16 59.0017
-    arc 16 4.9989 0 1 1 48 59.0017
+    move 16 0.0035
+    arc 16 15.9967 0 1 1 -16 0.0035
+    arc 16 15.9967 0 1 1 16 0.0035
     close
 end
+pop
 pop
 fill @g2
 stroke #0000007F
@@ -265,13 +271,17 @@ opacity 1
 ellipse 245 160.0092 1 0.9908
 push
 translate -1 1
+push
+matrix 0.730939 0 0 1 225.0706 173.1118
 fill @g11
+ellipse -0.0966 5.8882 8.8927 6.5
+pop
+fill none
 stroke #0000008B
 width 1
 cap round
 join round
 circle 225 179 6.5
-fill none
 stroke @g12
 opacity 0.1
 circle 225 179 5.5

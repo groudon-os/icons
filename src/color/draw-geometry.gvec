@@ -1,7 +1,7 @@
 gvec 1
 canvas 24 24
 
-radial g0 12 21.875 5.0498
+radial g0 0 0 12
     stop 0 #FFFFFF
     stop 1 #FFFFFF00
 end
@@ -61,15 +61,18 @@ linear g11 20.5 15 20.5 18
 end
 
 mask 0 0 24 24
+push
+matrix 1 0 0 0.177083 12 21.875
 fill @g0
 path
-    move 24 21.875
-    cubic 24 23.0486 18.6274 24 12 24
-    cubic 5.3726 24 0 23.0486 0 21.875
-    cubic 0 20.7014 5.3726 19.75 12 19.75
-    cubic 18.6274 19.75 24 20.7014 24 21.875
+    move 12 0
+    cubic 12 6.6274 6.6274 12 0 12
+    cubic -6.6274 12 -12 6.6274 -12 0
+    cubic -12 -6.6274 -6.6274 -12 0 -12
+    cubic 6.6274 -12 12 -6.6274 12 0
     close
 end
+pop
 mask 0 0 24 24
 push
 scale -1 1
@@ -77,15 +80,18 @@ fill @g1
 rect -24 19 24 5
 pop
 content
+push
+matrix 1 0 0 0.177083 12 21.875
 fill @g0
 path
-    move 24 21.875
-    cubic 24 23.0486 18.6274 24 12 24
-    cubic 5.3726 24 0 23.0486 0 21.875
-    cubic 0 20.7014 5.3726 19.75 12 19.75
-    cubic 18.6274 19.75 24 20.7014 24 21.875
+    move 12 0
+    cubic 12 6.6274 6.6274 12 0 12
+    cubic -6.6274 12 -12 6.6274 -12 0
+    cubic -12 -6.6274 -6.6274 -12 0 -12
+    cubic 6.6274 -12 12 -6.6274 12 0
     close
 end
+pop
 end
 content
 opacity 0.15

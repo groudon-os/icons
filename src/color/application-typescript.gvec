@@ -6,33 +6,29 @@ linear g0 26.6385 57.0001 26.6385 62.0001
     stop 0.5 #000000
     stop 1 #00000000
 end
-radial g1 9.8043 59.4706 2.975
+radial g1 0 0 3.6697
     stop 0 #000000
     stop 1 #00000000
 end
-radial g2 54.1957 59.4706 2.975
-    stop 0 #000000
-    stop 1 #00000000
-end
-linear g3 33.4881 -0.9377 33.4881 57.0687
+linear g2 33.4881 -0.9377 33.4881 57.0687
     stop 0 #F4F4F4
     stop 1 #DBDBDB
 end
-linear g4 32 2.0609 32 58
+linear g3 32 2.0609 32 58
     stop 0 #FFFFFF
     stop 0 #FFFFFF3C
     stop 1 #FFFFFF28
     stop 1 #FFFFFF64
 end
-linear g5 23.3962 56.7675 23.3962 -0.6761
+linear g4 23.3962 56.7675 23.3962 -0.6761
     stop 0 #00000051
     stop 1 #0000003D
 end
-linear g6 24.5584 1.1648 24.5584 58.9542
+linear g5 24.5584 1.1648 24.5584 58.9542
     stop 0 #64BAFF
     stop 1 #3689E6
 end
-linear g7 34.4133 0.7684 34.4133 59.8421
+linear g6 34.4133 0.7684 34.4133 59.8421
     stop 0 #64BAFF
     stop 1 #3689E6
 end
@@ -40,23 +36,29 @@ end
 fill @g0
 opacity 0.15
 rect 9.9 57 44.2 5
+push
+matrix 1 0 0 0.657218 9.8043 59.4706
 fill @g1
 path
-    move 9.9 57.0002
-    cubic 9.9 57.0002 9.9 61.9999 9.9 61.9999
-    cubic 8.2868 62.0099 6 60.8797 6 59.4997
-    cubic 6 58.1197 7.8002 57.0002 9.9 57.0002
+    move 0.0957 -3.7588
+    cubic 0.0957 -3.7588 0.0957 3.8485 0.0957 3.8485
+    cubic -1.5175 3.8637 -3.8043 2.1441 -3.8043 0.0443
+    cubic -3.8043 -2.0555 -2.0041 -3.7588 0.0957 -3.7588
     close
 end
-fill @g2
+pop
+push
+matrix 1 0 0 0.657218 54.1957 59.4706
+fill @g1
 path
-    move 54.1 57.0002
-    cubic 54.1 57.0002 54.1 61.9999 54.1 61.9999
-    cubic 55.7132 62.0099 58 60.8797 58 59.4997
-    cubic 58 58.1197 56.1998 57.0002 54.1 57.0002
+    move -0.0957 -3.7588
+    cubic -0.0957 -3.7588 -0.0957 3.8485 -0.0957 3.8485
+    cubic 1.5175 3.8637 3.8043 2.1441 3.8043 0.0443
+    cubic 3.8043 -2.0555 2.0041 -3.7588 -0.0957 -3.7588
     close
 end
-fill @g3
+pop
+fill @g2
 opacity 1
 path
     move 9 0.9999
@@ -67,7 +69,7 @@ path
     close
 end
 fill none
-stroke @g4
+stroke @g3
 cap round
 path
     move 54.5 58.5
@@ -76,7 +78,7 @@ path
     line 54.5 1.5
     close
 end
-stroke @g5
+stroke @g4
 width 0.9999
 cap butt
 join round
@@ -88,7 +90,7 @@ path
     cubic 8.5 39.8333 8.5 20.1667 8.5 0.5001
     close
 end
-fill @g6
+fill @g5
 stroke none
 path
     move 26.1364 41.5
@@ -102,7 +104,7 @@ path
     line 26.1364 41.5
     close
 end
-fill @g7
+fill @g6
 path
     move 41.3872 19
     cubic 37.224 19 34.5551 21.6386 34.5551 25.1046

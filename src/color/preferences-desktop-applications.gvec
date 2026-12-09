@@ -1,24 +1,20 @@
 gvec 1
 canvas 48 48
 
-radial g0 39.993 24 3.3573
+radial g0 0 0 5.0095
     stop 0 #181818
     stop 1 #18181800
 end
-radial g1 -8.007 -24 3.3573
-    stop 0 #181818
-    stop 1 #18181800
-end
-linear g2 25.2093 26.2678 25.2093 21.7496
+linear g1 25.2093 26.2678 25.2093 21.7496
     stop 0 #18181800
     stop 0.5 #181818
     stop 1 #18181800
 end
-linear g3 23.5283 6.0832 23.5283 44.2331
+linear g2 23.5283 6.0832 23.5283 44.2331
     stop 0 #667885
     stop 1 #485A6C
 end
-linear g4 39 7 39 42.9454
+linear g3 39 7 39 42.9454
     stop 0 #FFFFFF
     stop 0.0278 #FFFFFF3C
     stop 0.9737 #FFFFFF28
@@ -27,22 +23,30 @@ end
 
 push
 translate 0 20
+push
+matrix 1 0 0 0.44915 39.993 24
 fill @g0
 opacity 0.4
-rect 40 21.75 5 4.5
+rect 0.007 -5.0095 5 10.0189
+pop
 push
 scale -1 -1
-fill @g1
-rect -8 -26.25 5 4.5
+push
+matrix 1 0 0 0.44915 -8.007 -24
+fill @g0
+opacity 0.4
+rect 0.007 -5.0095 5 10.0189
 pop
-fill @g2
+pop
+fill @g1
+opacity 0.4
 rect 8 21.75 32 4.5
 pop
-fill @g3
+fill @g2
 stroke #27344580
 roundrect 4.5 5.5 39 39 4
 fill none
-stroke @g4
+stroke @g3
 cap round
 join round
 opacity 0.3

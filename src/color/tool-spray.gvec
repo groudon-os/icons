@@ -7,16 +7,16 @@ linear g0 4.6048 292.5995 4.1953 292.6638
     stop 1 #FFFFFF28
     stop 1 #FFFFFF64
 end
-linear g1 3.3422 293.5959 5.3074 293.3102
+linear g1 3.3422 293.5959 5.3082 293.3159
     stop 0 #D48E15
     stop 0.551733 #F9C440
     stop 1 #FFF394
 end
-linear g2 4.1586 295.7408 6.4298 295.409
+linear g2 4.1586 295.7408 6.4303 295.4129
     stop 0 #68B723
     stop 1 #D1FF82
 end
-linear g3 8.5548 293.3197 7.0075 293.5509
+linear g3 8.5548 293.3197 7.0071 293.5487
     stop 0 #FFFFFF
     stop 0.25102 #FFFFFF3C
     stop 1 #FFFFFF28

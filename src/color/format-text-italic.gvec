@@ -7,15 +7,11 @@ radial g0 12 25 40
     stop 0.704952 #4B4B4B
     stop 1 #3F3F3F
 end
-radial g1 18 42.5 1.7321
+radial g1 0 0 2
     stop 0 #000000
     stop 1 #00000000
 end
-radial g2 5 42.5 1.7321
-    stop 0 #000000
-    stop 1 #00000000
-end
-linear g3 16 44 16 41
+linear g2 16 44 16 41
     stop 0 #00000000
     stop 0.5 #000000
     stop 1 #00000000
@@ -172,28 +168,34 @@ path
 end
 push
 translate 0 2.5
+push
+matrix 1 0 0 0.75 18 42.5
 fill @g1
 path
-    move 18 41
-    line 18 44
-    line 18.5 44
-    cubic 19.331 44 20 43.331 20 42.5
-    cubic 20 41.669 19.331 41 18.5 41
-    line 18 41
+    move 0 -2
+    line 0 2
+    line 0.5 2
+    cubic 1.331 2 2 1.108 2 0
+    cubic 2 -1.108 1.331 -2 0.5 -2
+    line 0 -2
     close
 end
-fill @g2
+pop
+push
+matrix 1 0 0 0.75 5 42.5
+fill @g1
 path
-    move 4.4062 41
-    cubic 3.6272 41 3 41.6272 3 42.4062
-    line 3 42.5938
-    cubic 3 43.3728 3.6272 44 4.4062 44
-    line 5 44
-    line 5 41
-    line 4.4062 41
+    move -0.5938 -2
+    cubic -1.3728 -2 -2 -1.1638 -2 -0.125
+    line -2 0.125
+    cubic -2 1.1638 -1.3728 2 -0.5938 2
+    line 0 2
+    line 0 -2
+    line -0.5938 -2
     close
 end
-fill @g3
+pop
+fill @g2
 path
     move 5 41
     line 18 41

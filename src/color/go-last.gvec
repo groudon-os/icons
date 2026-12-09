@@ -5,7 +5,7 @@ linear g0 22.5709 8.0377 22.5709 40.2749
     stop 0 #9BDB4D
     stop 1 #68B723
 end
-radial g1 24 39 7.9369
+radial g1 0 0 21
     stop 0 #000000
     stop 1 #00000000
 end
@@ -65,15 +65,18 @@ path
     cubic 23.5137 9.4466 23.9649 9.0273 24.5684 9.0273
     close
 end
+push
+matrix 1 0 0 0.142843 24 39
 fill @g1
 stroke none
 opacity 0.1629
 path
-    move 45 39
-    arc 21 2.9997 0 1 1 3 39
-    arc 21 2.9997 0 1 1 45 39
+    move 21 0
+    arc 21 21 0 1 1 -21 0
+    arc 21 21 0 1 1 21 0
     close
 end
+pop
 fill none
 stroke @g2
 cap butt

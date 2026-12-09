@@ -1,7 +1,7 @@
 gvec 1
 canvas 24 24
 
-radial g0 12 3 23.8157
+radial g0 0 0 27.5
     stop 0 #737373
     stop 0.26238 #636363
     stop 0.704952 #4B4B4B
@@ -12,7 +12,46 @@ linear g1 23 16 23 21
     stop 1 #C6262E
 end
 
+push
+matrix 1 0 0 0.75 12 3
 fill @g0
+path
+    move -5.5 0.6667
+    line -10 16.6667
+    line -7.5 16.6667
+    line -6.4492 12.6667
+    line -1.5508 12.6667
+    line -0.5 16.6667
+    line 2 16.6667
+    line -2.5 0.6667
+    close
+    move -4.1758 4
+    line -3.8242 4
+    line -2.25 10
+    line -5.75 10
+    close
+    move 2.5 6
+    line 2.5 8.6667
+    line 7 8.6667
+    cubic 7.2761 8.6667 7.5 8.9651 7.5 9.3333
+    line 7.5 10
+    line 4 10
+    cubic 2.6193 10 1.5 11.4924 1.5 13.3333
+    cubic 1.5 15.1743 2.6193 16.6667 4 16.6667
+    line 9.5 16.6667
+    line 9.5 9.3333
+    cubic 9.5 7.4924 8.3807 6 7 6
+    close
+    move 4 12.6667
+    line 7.5 12.6667
+    line 7.5 14
+    line 4 14
+    cubic 3.7239 14 3.5 13.7015 3.5 13.3333
+    cubic 3.5 12.9651 3.7239 12.6667 4 12.6667
+    close
+end
+pop
+fill none
 stroke #00000099
 cap round
 join round

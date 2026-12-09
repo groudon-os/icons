@@ -5,12 +5,12 @@ linear g0 10.8242 30.9999 10.8242 13.2324
     stop 0 #000000
     stop 1 #00000000
 end
-linear g1 1.3441 7.8213 15.2194 7.8213
+linear g1 1.3441 7.8213 14.2899 4.3525
     stop 0 #FFC27D
     stop 0.26238 #FFA154
     stop 1 #F37329
 end
-linear g2 11.5756 2.6788 13.7778 12.4452
+linear g2 11.5756 2.6788 11.208 12.3474
     stop 0 #FFFFFF
     stop 0.130991 #FFFFFF3C
     stop 0.90155 #FFFFFF28

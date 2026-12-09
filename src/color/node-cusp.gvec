@@ -1,11 +1,11 @@
 gvec 1
 canvas 16 16
 
-linear g0 -0.1807 6.2345 -0.4459 4.0663
+linear g0 -0.1807 6.2345 -0.3166 4.0582
     stop 0 #555753
     stop 1 #55575300
 end
-linear g1 -0.0032 5.6291 -0.2684 2.3869
+linear g1 -0.0032 5.6291 -0.1382 2.3815
     stop 0 #BABDB6
     stop 1 #EEEEEC00
 end

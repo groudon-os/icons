@@ -17,7 +17,7 @@ linear g2 12 1.6083 12 14
     stop 0.984301 #FFFFFF28
     stop 1 #FFFFFF64
 end
-radial g3 7.8274 0.5234 16.7883
+radial g3 0 0 17.4978
     stop 0 #FFED8C
     stop 0.26238 #FB9858
     stop 0.66094 #DC572A
@@ -112,19 +112,21 @@ path
     line 3.375 2.5
     close
 end
+push
+matrix 1 0 0 0.920557 7.8274 0.5234
 fill @g3
 stroke none
 path
-    move 2.9187 6.5
-    line 7.9187 0.5
-    line 13.0813 6.5
-    line 10.5 6.5
-    line 10.5 10.5
-    line 5.5 10.5
-    line 5.5 6.5
+    move -4.9087 6.4924
+    line 0.0913 -0.0254
+    line 5.2539 6.4924
+    line 2.6726 6.4924
+    line 2.6726 10.8376
+    line -2.3274 10.8376
+    line -2.3274 6.4924
     close
 end
-fill none
+pop
 stroke #722C00
 cap butt
 miter 7

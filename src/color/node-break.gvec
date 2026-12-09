@@ -18,11 +18,11 @@ linear g3 -8.9786 424.0221 -8.9786 428.3075
     stop 1 #FFFFFF00
 end
 
+layer 0 0 16 16 0.5
 fill #D3D7CF
 stroke #555753
 cap round
 join round
-opacity 0.5
 rect -1.5 2.5 19 2
 push
 matrix 0.857143 0 0 0.857143 15.2857 -360.7143
@@ -49,7 +49,11 @@ path
     close
 end
 pop
-opacity 1
+end
+fill #D3D7CF
+stroke #555753
+cap round
+join round
 rect -1.5 11.5 5 2
 push
 matrix 0.714287 0 0 0.714285 10.5714 -291.4282

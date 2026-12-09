@@ -1,7 +1,7 @@
 gvec 1
 canvas 24 24
 
-radial g0 12.4032 13.3337 9.7183
+radial g0 0 0 10.5714
     stop 0 #000000
     stop 1 #00000000
 end
@@ -16,23 +16,27 @@ linear g2 14 7 14 14
     stop 1 #FFFFFF64
 end
 
+push
+matrix 0.992131 -0.034012 -0.034012 0.852986 12.4032 13.3337
 fill @g0
 winding evenodd
 path
-    move 10.1008 5.1673
-    line 3.9613 14.8421
-    line 2 20.6678
-    line 4.7287 21.292
-    line 18.2015 21.5
-    line 20.1628 19.7315
-    line 24 10.785
-    line 23.6588 7.1439
+    move -2.6525 -9.6796
+    line -8.4598 1.431
+    line -10.2049 8.1912
+    line -7.4257 9.0338
+    line 6.1809 9.8203
+    line 8.0893 7.8231
+    line 11.6022 -2.5254
+    line 11.1113 -6.8136
     close
 end
+pop
 fill @g1
 stroke #BC245D80
 width 0.9898
 join round
+winding evenodd
 path
     move 3.4358 19.5051
     line 17.1216 19.5051

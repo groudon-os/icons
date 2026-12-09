@@ -6,56 +6,44 @@ linear g0 15.3192 40 15.3192 42
     stop 0.5 #000000
     stop 1 #00000000
 end
-radial g1 6.9022 40.9883 1.3304
+radial g1 0 0 1.8348
     stop 0 #000000
     stop 1 #00000000
 end
-radial g2 29.0979 40.9883 1.3304
-    stop 0 #000000
-    stop 1 #00000000
-end
-linear g3 22.5 -13.625 23 -39.125
+linear g2 22.5 -13.625 23 -39.125
     stop 0 #E2B369
     stop 1 #C79B55
 end
-linear g4 12 -8 12 -40
+linear g3 12 -8 12 -40
     stop 0 #FFFFFF
     stop 0.0625 #FFFFFF3C
     stop 0.967723 #FFFFFF28
     stop 1 #FFFFFF64
 end
-linear g5 321 56 321 66
+linear g4 321 56 321 66
     stop 0 #FFFFFF
     stop 0.065624 #DDDDDD
     stop 0.66094 #ABACAE
     stop 1 #89898B
 end
-linear g6 320.498 57.998 320.498 62
+linear g5 320.498 57.998 320.498 62
     stop 0 #FFFFFF
     stop 1 #FFFFFF00
 end
-linear g7 21 5 21 9
+linear g6 21 5 21 9
     stop 0 #FFFFFF
     stop 1 #FFFFFF00
 end
-linear g8 27.3192 43 27.3192 45
+linear g7 27.3192 43 27.3192 45
     stop 0 #00000000
     stop 0.5 #000000
     stop 1 #00000000
 end
-radial g9 18.9022 43.9883 1.3304
-    stop 0 #000000
-    stop 1 #00000000
-end
-radial g10 41.0979 43.9883 1.3304
-    stop 0 #000000
-    stop 1 #00000000
-end
-linear g11 31.7441 13.5312 31.7441 42.5346
+linear g8 31.7441 13.5312 31.7441 42.5346
     stop 0 #F4F4F4
     stop 1 #DBDBDB
 end
-linear g12 31 15.5468 31 42.8649
+linear g9 31 15.5468 31 42.8649
     stop 0 #FFFFFF
     stop 0.036262 #FFFFFF3C
     stop 0.950563 #FFFFFF28
@@ -67,39 +55,45 @@ translate 1 0
 fill @g0
 opacity 0.15
 rect 6.95 40 22.1 2
+push
+matrix 1 0 0 0.525774 6.9022 40.9883
 fill @g1
 path
-    move 6.95 40.0001
-    cubic 6.95 40.0001 6.95 42 6.95 42
-    cubic 6.1434 42.0038 5 41.5519 5 40.9999
-    cubic 5 40.4479 5.9001 40.0001 6.95 40.0001
-    close
-end
-fill @g2
-path
-    move 29.05 40.0001
-    cubic 29.05 40.0001 29.05 42 29.05 42
-    cubic 29.8566 42.0038 31 41.5519 31 40.9999
-    cubic 31 40.4479 30.0999 40.0001 29.05 40.0001
+    move 0.0478 -1.8795
+    cubic 0.0478 -1.8795 0.0478 1.9242 0.0478 1.9242
+    cubic -0.7588 1.9314 -1.9022 1.0719 -1.9022 0.0221
+    cubic -1.9022 -1.0278 -1.0021 -1.8795 0.0478 -1.8795
     close
 end
 pop
 push
+matrix 1 0 0 0.525774 29.0979 40.9883
+fill @g1
+path
+    move -0.0479 -1.8795
+    cubic -0.0479 -1.8795 -0.0479 1.9242 -0.0479 1.9242
+    cubic 0.7587 1.9314 1.9021 1.0719 1.9021 0.0221
+    cubic 1.9021 -1.0278 1.002 -1.8795 -0.0479 -1.8795
+    close
+end
+pop
+pop
+push
 scale 1 -1
-fill @g3
+fill @g2
 stroke #66430B7F
 roundrect 6.5 -40.5 30 32 1.5
 pop
 push
 scale 1 -1
 fill none
-stroke @g4
+stroke @g3
 opacity 0.5
 roundrect 7.5 -39.5 28 30 0.5
 pop
 push
 translate -299 -52
-fill @g5
+fill @g4
 stroke #00000058
 path
     move 327.5 63.5
@@ -114,7 +108,7 @@ path
     cubic 312.5 62.5 312.6161 63.4558 313.5 63.5
     close
 end
-fill @g6
+fill @g5
 stroke none
 path
     move 316 62
@@ -137,7 +131,7 @@ path
     move 14.5071 10.5
     line 28.5071 10.5
 end
-stroke @g7
+stroke @g6
 roundrect 16.5 5.5 10 5 1
 stroke #000000
 opacity 0.1
@@ -156,28 +150,34 @@ path
 end
 push
 translate 1 0
-fill @g8
+fill @g7
 stroke none
 opacity 0.15
 rect 18.95 43 22.1 2
-fill @g9
+push
+matrix 1 0 0 0.525774 18.9022 43.9883
+fill @g1
 path
-    move 18.95 43.0001
-    cubic 18.95 43.0001 18.95 45 18.95 45
-    cubic 18.1434 45.0038 17 44.5519 17 43.9999
-    cubic 17 43.4479 17.9001 43.0001 18.95 43.0001
-    close
-end
-fill @g10
-path
-    move 41.05 43.0001
-    cubic 41.05 43.0001 41.05 45 41.05 45
-    cubic 41.8566 45.0038 43 44.5519 43 43.9999
-    cubic 43 43.4479 42.0999 43.0001 41.05 43.0001
+    move 0.0478 -1.8795
+    cubic 0.0478 -1.8795 0.0478 1.9242 0.0478 1.9242
+    cubic -0.7588 1.9314 -1.9022 1.0719 -1.9022 0.0221
+    cubic -1.9022 -1.0278 -1.0021 -1.8795 0.0478 -1.8795
     close
 end
 pop
-fill @g11
+push
+matrix 1 0 0 0.525774 41.0979 43.9883
+fill @g1
+path
+    move -0.0479 -1.8795
+    cubic -0.0479 -1.8795 -0.0479 1.9242 -0.0479 1.9242
+    cubic 0.7587 1.9314 1.9021 1.0719 1.9021 0.0221
+    cubic 1.9021 -1.0278 1.002 -1.8795 -0.0479 -1.8795
+    close
+end
+pop
+pop
+fill @g8
 stroke #00000058
 width 0.9999
 opacity 1
@@ -190,7 +190,7 @@ path
     close
 end
 fill none
-stroke @g12
+stroke @g9
 width 1
 cap round
 path

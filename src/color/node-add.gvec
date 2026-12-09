@@ -21,7 +21,7 @@ linear g3 -9.0982 423.6529 -9.0982 429.0097
     stop 0 #FFFFFF
     stop 1 #FFFFFF00
 end
-radial g4 4.9955 1.0868 12.4643
+radial g4 0 0 13.0072
     stop 0 #CDF87E
     stop 0.26238 #A2E34F
     stop 0.66094 #68B723
@@ -76,23 +76,26 @@ path
     close
 end
 pop
+push
+matrix 1 0 0 0.918253 4.9955 1.0868
 fill @g4
 path
-    move 3.5003 3.4997
-    line 3.5003 1.4924
-    line 6.5003 1.4924
-    line 6.5003 3.4997
-    line 8.5076 3.4997
-    line 8.5076 6.4997
-    line 6.5003 6.4997
-    line 6.5003 8.507
-    line 3.5003 8.507
-    line 3.5003 6.4997
-    line 1.493 6.4997
-    line 1.493 3.4997
-    line 3.5003 3.4997
+    move -1.4952 2.6277
+    line -1.4952 0.4417
+    line 1.5048 0.4417
+    line 1.5048 2.6277
+    line 3.5121 2.6277
+    line 3.5121 5.8948
+    line 1.5048 5.8948
+    line 1.5048 8.0808
+    line -1.4952 8.0808
+    line -1.4952 5.8948
+    line -3.5025 5.8948
+    line -3.5025 2.6277
+    line -1.4952 2.6277
     close
 end
+pop
 fill none
 stroke #0F5A00
 cap round

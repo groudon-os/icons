@@ -84,13 +84,12 @@ path
 end
 pop
 pop
-push
+layer 0 0 16 16 0.5
 translate 0 1
 fill #D3D7CF
 stroke #555753
 cap round
 join round
-opacity 0.5
 rect -1.5 1.5 5 2
 push
 matrix 0.714287 0 0 0.714285 10.5714 -301.4282
@@ -146,4 +145,4 @@ path
     close
 end
 pop
-pop
+end

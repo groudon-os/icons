@@ -1,20 +1,22 @@
 gvec 1
 canvas 24 24
 
-radial g0 11.7414 21 5.8117
+radial g0 0 0 11.2586
     stop 0 #000000
     stop 1 #00000000
 end
 
+push
+matrix 1 0 0 0.266463 11.7414 21
 fill @g0
 winding evenodd
 opacity 0.1833
-ellipse 11.7414 21 11.2586 3
+circle 0 0 11.2586
+pop
 fill none
 stroke #0E141F
 width 3
 cap round
-opacity 1
 path
     move 11.0223 13.3659
     cubic 12.0063 14.4924 10.2357 15.5973 9.323 15.4784

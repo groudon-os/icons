@@ -56,9 +56,9 @@ path
     cubic 11.5571 11.9956 11.024 11.0564 11.4785 11.3281
     close
 end
-push
+layer 0 0 24 24 0.22
 translate 0 1
-opacity 0.22
+opacity 1
 path
     move 11 2.5
     line 11 7.25
@@ -157,7 +157,7 @@ path
     cubic 12.6449 12.7289 12.322 12.6094 12 12.6094
     close
 end
-pop
+end
 opacity 0.2
 path
     move 11 3.5

@@ -6,29 +6,25 @@ linear g0 17.0888 41 17.0888 43
     stop 0.5 #000000
     stop 1 #00000000
 end
-radial g1 7.9509 41.9882 1.3474
+radial g1 0 0 1.8819
     stop 0 #00000045
     stop 1 #0000005E
 end
-radial g2 32.0491 41.9882 1.3474
-    stop 0 #00000045
-    stop 1 #0000005E
-end
-linear g3 20 9.4233 20 57.0776
+linear g2 20 9.4233 20 57.0776
     stop 0 #8CD5FF
     stop 1 #3689E6
 end
-linear g4 20 17 20 40
+linear g3 20 17 20 40
     stop 0 #FFFFFF
     stop 0 #FFFFFF3C
     stop 1 #FFFFFF28
     stop 1 #FFFFFF64
 end
-linear g5 28 6 28 30.4576
+linear g4 28 6 28 30.4576
     stop 0 #FFA154
     stop 1 #F37329
 end
-linear g6 30 7 30 29
+linear g5 30 7 30 29
     stop 0 #FFFFFF
     stop 0.0455 #FFFFFF3C
     stop 0.9545 #FFFFFF28
@@ -38,23 +34,29 @@ end
 fill @g0
 opacity 0.15
 rect 8 41 24 2
+push
+matrix 1 0 0 0.51263 7.9509 41.9882
 fill @g1
 path
-    move 8 41.0001
-    cubic 8 41.0001 8 43 8 43
-    cubic 7.1727 43.004 6 42.5519 6 41.9999
-    cubic 6 41.4479 6.9232 41.0001 8 41.0001
+    move 0.0491 -1.9276
+    cubic 0.0491 -1.9276 0.0491 1.9737 0.0491 1.9737
+    cubic -0.7782 1.9815 -1.9509 1.0996 -1.9509 0.0228
+    cubic -1.9509 -1.054 -1.0277 -1.9276 0.0491 -1.9276
     close
 end
-fill @g2
+pop
+push
+matrix 1 0 0 0.51263 32.0491 41.9882
+fill @g1
 path
-    move 32 41.0001
-    cubic 32 41.0001 32 43 32 43
-    cubic 32.8273 43.004 34 42.5519 34 41.9999
-    cubic 34 41.4479 33.0768 41.0001 32 41.0001
+    move -0.0491 -1.9276
+    cubic -0.0491 -1.9276 -0.0491 1.9737 -0.0491 1.9737
+    cubic 0.7782 1.9815 1.9509 1.0996 1.9509 0.0228
+    cubic 1.9509 -1.054 1.0277 -1.9276 -0.0491 -1.9276
     close
 end
-fill @g3
+pop
+fill @g2
 opacity 1
 rect 11 15 18 27
 fill #000000
@@ -191,7 +193,7 @@ path
     move 12.5 29.5
     cubic 17.4793 29.5 22.4585 29.5 27.4377 29.5
 end
-stroke @g4
+stroke @g3
 cap round
 join miter
 rect 8.5 16.5 23 24
@@ -275,13 +277,13 @@ path
 end
 opacity 0.15
 roundrect 17 6 26 26 3.12
-fill @g5
+fill @g4
 stroke #A6210080
 cap butt
 opacity 1
 roundrect 17.5 5.5 25 25 3
 fill none
-stroke @g6
+stroke @g5
 cap round
 join round
 opacity 0.5

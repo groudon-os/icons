@@ -1,7 +1,7 @@
 gvec 1
 canvas 16 16
 
-radial g0 7.938 3.6023 13.5592
+radial g0 0 0 13.9461
     stop 0 #E4C6FA
     stop 0.26238 #CD9EF7
     stop 0.704952 #A56DE2
@@ -24,7 +24,12 @@ radial g3 38.6589 9.3411 8.3417
     stop 1 #FFFC041F
 end
 
+push
+matrix 1 0 0 0.945286 7.938 3.6023
 fill @g0
+rect -5.5 -0.1738 11 11.6367
+pop
+fill none
 stroke @g1
 cap round
 join round

@@ -1,99 +1,100 @@
 gvec 1
 canvas 64 64
 
-radial g0 37.993 43.5 4.1873
+radial g0 0 0 5.0095
     stop 0 #181818
     stop 1 #18181800
 end
-radial g1 -10.007 -43.5 4.1873
-    stop 0 #181818
-    stop 1 #18181800
-end
-linear g2 25.0581 47.0277 25.0581 39.9994
+linear g1 25.0581 47.0277 25.0581 39.9994
     stop 0 #18181800
     stop 0.5 #181818
     stop 1 #18181800
 end
-linear g3 19.6934 13.1578 19.6934 16.5772
+linear g2 19.6934 13.1578 19.6934 16.5772
     stop 0 #F4F4F4
     stop 1 #DBDBDB
 end
-linear g4 39.9349 16.6472 39.9349 13.1625
+linear g3 39.9349 16.6472 39.9349 13.1625
     stop 0 #AAAAAA
     stop 1 #C8C8C8
 end
-linear g5 20.0781 13.7739 20.0781 16.1655
+linear g4 20.0781 13.7739 20.0781 16.1655
     stop 0 #FFFFFF
     stop 1 #FFFFFF00
 end
-linear g6 22.5964 21.6062 22.5964 46.5629
+linear g5 22.5964 21.6062 22.5964 46.5629
     stop 0 #F4F4F4
     stop 1 #DBDBDB
 end
-linear g7 37.9227 47.0741 37.9227 21.6402
+linear g6 37.9227 47.0741 37.9227 21.6402
     stop 0 #AAAAAA
     stop 1 #C8C8C8
 end
-linear g8 23.5448 21.6145 23.5448 46.7378
+linear g7 23.5448 21.6145 23.5448 46.7378
     stop 0 #FFFFFF
     stop 1 #FFFFFF00
 end
-linear g9 -28.5785 26.8248 -28.5785 59.7424
+linear g8 -28.5785 26.8248 -28.5785 59.7424
     stop 0 #F4F4F4
     stop 1 #DBDBDB
 end
-linear g10 -43 19.9714 -43 57.7147
+linear g9 -43 19.9714 -43 57.7147
     stop 0 #FFFFFF
     stop 0.010415 #FFFFFF3C
     stop 0.982658 #FFFFFF28
     stop 1 #FFFFFF64
 end
-linear g11 55 18.5 55 59.5
+linear g10 55 18.5 55 59.5
     stop 0 #FFA154
     stop 1 #F37329
 end
-linear g12 43 19.9714 43 57.7147
+linear g11 43 19.9714 43 57.7147
     stop 0 #FFFFFF
     stop 0.010415 #FFFFFF3C
     stop 0.982658 #FFFFFF28
     stop 1 #FFFFFF64
 end
-linear g13 42.4345 57.6011 42.4345 17.6827
+linear g12 42.4345 57.6011 42.4345 17.6827
     stop 0 #00000051
     stop 1 #0000003D
 end
-linear g14 38.8817 -10.4748 38.8817 64.0148
+linear g13 38.8817 -10.4748 38.8817 64.0148
     stop 0 #AAAAAA
     stop 1 #C8C8C8
 end
-linear g15 38.8817 5.5252 38.8817 80.0148
+linear g14 38.8817 5.5252 38.8817 80.0148
     stop 0 #AAAAAA
     stop 1 #C8C8C8
 end
-linear g16 27.6942 -10.4748 27.6942 64.0148
+linear g15 27.6942 -10.4748 27.6942 64.0148
     stop 0 #AAAAAA
     stop 1 #C8C8C8
 end
-linear g17 26.8817 95.4748 26.8817 20.9852
+linear g16 26.8817 95.4748 26.8817 20.9852
     stop 0 #AAAAAA
     stop 1 #C8C8C8
 end
 
-push
+layer 0 0 64 64 0.15
 matrix -1.684211 0 0 0.714286 72.4211 28.4286
+push
+matrix 1 0 0 0.698678 37.993 43.5
 fill @g0
-opacity 0.15
-rect 38 40 5 7
+rect 0.007 -5.0095 5 10.0189
+pop
 push
 scale -1 -1
+push
+matrix 1 0 0 0.698678 -10.007 -43.5
+fill @g0
+rect 0.007 -5.0095 5 10.0189
+pop
+pop
 fill @g1
-rect -10 -47 5 7
-pop
-fill @g2
 rect 10 40 28 7
-pop
-fill @g3
-stroke @g4
+end
+fill @g2
+stroke @g3
 width 0.9999
 join round
 opacity 0.5
@@ -105,7 +106,7 @@ path
     close
 end
 fill none
-stroke @g5
+stroke @g4
 opacity 0.3
 path
     move 48.5 13.5
@@ -114,8 +115,8 @@ path
     line 48.5 16
     close
 end
-fill @g6
-stroke @g7
+fill @g5
+stroke @g6
 opacity 0.75
 path
     move 55.5 15.5
@@ -125,7 +126,7 @@ path
     close
 end
 fill none
-stroke @g8
+stroke @g7
 opacity 0.45
 path
     move 54.5 16.5
@@ -136,20 +137,20 @@ path
 end
 push
 scale -1 1
-fill @g9
+fill @g8
 stroke none
 opacity 1
 rect -55 19 51 40
 pop
 push
 scale -1 1
-stroke @g10
+stroke @g9
 width 1
 cap square
 opacity 1
 rect -59.5 19.5 55.0001 39.0001
 pop
-fill @g11
+fill @g10
 stroke none
 opacity 1
 path
@@ -159,7 +160,7 @@ path
     cubic 59.2457 18.5 56.5627 18.5 55 18.5
 end
 fill none
-stroke @g12
+stroke @g11
 width 1
 cap square
 join miter
@@ -179,7 +180,7 @@ path
     cubic 60.5 58 60.4917 32.0628 60.5 18.5
     line 55 18.5
 end
-stroke @g13
+stroke @g12
 width 0.9999
 opacity 1
 path
@@ -188,7 +189,7 @@ path
     line 3.5 18.5
     line 55 18.5
 end
-fill @g14
+fill @g13
 stroke none
 path
     move 50 45
@@ -286,7 +287,7 @@ path
     line 28.25 23
     close
 end
-fill @g15
+fill @g14
 opacity 1
 path
     move 50 53
@@ -320,7 +321,7 @@ path
     line 40 49
     close
 end
-fill @g16
+fill @g15
 path
     move 39 45
     line 39 44
@@ -343,7 +344,7 @@ path
     line 36 33
     close
 end
-fill @g17
+fill @g16
 path
     move 39 48
     line 39 49
@@ -371,7 +372,7 @@ path
     line 29 52
     close
 end
-fill @g11
+fill @g10
 opacity 0.5
 path
     move 9 42

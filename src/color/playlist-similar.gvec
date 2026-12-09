@@ -1,7 +1,7 @@
 gvec 1
 canvas 16 16
 
-radial g0 7 1.6643 13.5592
+radial g0 0 0 13.9461
     stop 0 #90DBEC
     stop 0.26238 #55C1EC
     stop 0.704952 #3689E6
@@ -17,35 +17,39 @@ linear g2 7 2.7665 7 11.1224
     stop 0.977117 #FFFFFF28
     stop 1 #FFFFFF64
 end
-radial g3 9 3.6643 13.5592
-    stop 0 #90DBEC
-    stop 0.26238 #55C1EC
-    stop 0.704952 #3689E6
-    stop 1 #2B63A0
-end
-linear g4 9 14.641 9 3.3305
+linear g3 9 14.641 9 3.3305
     stop 0 #185F9A
     stop 1 #599EC9
 end
-linear g5 9 4.7665 9 13.1224
+linear g4 9 4.7665 9 13.1224
     stop 0 #FFFFFF
     stop 0.027158 #FFFFFF3C
     stop 0.977117 #FFFFFF28
     stop 1 #FFFFFF64
 end
 
+push
+matrix 1 0 0 0.945286 7 1.6643
 fill @g0
+rect -5.5 -0.1738 11 11.6367
+pop
+fill none
 stroke @g1
 cap round
 join round
 rect 1.5 1.5 11 11
-fill none
 stroke @g2
 join miter
 opacity 0.5
 rect 2.5 2.5 9 9
-fill @g3
-stroke @g4
+push
+matrix 1 0 0 0.945286 9 3.6643
+fill @g0
+stroke none
+opacity 1
+rect -5.5 -0.1738 11 11.6367
+pop
+stroke @g3
 join round
 opacity 1
 rect 3.5 3.5 11 11
@@ -91,7 +95,7 @@ path
     close
 end
 fill none
-stroke @g5
+stroke @g4
 join miter
 opacity 0.5
 rect 4.5 4.5 9 9

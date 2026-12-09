@@ -6,90 +6,92 @@ linear g0 -1051.9355 -150.6969 -1051.9355 327.6604
     stop 0.5 #000000
     stop 1 #00000000
 end
-radial g1 -211.1459 85.6679 273.8421
+radial g1 0 0 324.9999
     stop 0 #000000
     stop 1 #00000000
 end
-radial g2 -1567.7248 85.6679 273.8421
-    stop 0 #000000
-    stop 1 #00000000
-end
-linear g3 317.5996 54.4563 322.4264 96.1147
+linear g2 317.5996 54.4563 322.2611 96.1332
     stop 0 #555753
     stop 0.526394 #555652
     stop 0.625537 #5E605B
     stop 1 #3E3F3C
 end
-linear g4 325.3576 71.7411 318.0842 57.6786
+linear g3 325.3576 71.7411 318.0842 57.6786
     stop 0 #EDD400
     stop 0.5 #C3AF07
     stop 1 #FFEB3E
 end
-linear g5 318.7798 88.6191 318.7798 95.1161
+linear g4 318.7798 88.6191 318.7798 95.1161
     stop 0 #DEDEDA
     stop 0.784793 #DEDEDA
     stop 1 #838375
 end
-linear g6 316.0005 89.9998 316.0005 83.9998
+linear g5 316.0005 89.9998 316.0005 83.9998
     stop 0 #BB5E12
     stop 1 #CD8033
 end
-linear g7 16.8459 8.6785 30.5078 78.5053
+linear g6 16.8459 8.6785 30.5078 78.5053
     stop 0 #FFFFFF
     stop 1 #FFFFFF00
 end
-radial g8 319.5938 93.5625 7.8755
+radial g7 0 0 14.5938
     stop 0 #FFFFFF
     stop 1 #FFFFFF00
 end
-linear g9 312.3576 82.9911 329.4826 95.9911
+linear g8 312.3576 82.9911 329.4826 95.9911
     stop 0 #FFFFFF00
     stop 0.276462 #FFFFFFCC
     stop 0.772152 #FFFFFF
     stop 1 #FFFFFF00
 end
-radial g10 321.2178 73.5647 34.5515
+radial g9 321.2178 73.5647 34.5515
     stop 0 #FFFFFF
     stop 1 #FFFFFF00
 end
-radial g11 163 216 48.0915
+radial g10 0 0 246.2925
     stop 0 #414240
     stop 1 #181818
 end
-radial g12 206 203 18.6667
+radial g11 206 203 18.6667
     stop 0 #A2A2A2
     stop 1 #FFFFFF00
 end
-radial g13 314.5631 78.9849 10.7569
+radial g12 314.5631 78.9849 10.7569
     stop 0 #424242
     stop 1 #000000
 end
 
-push
+layer 0 0 48 48 0.5873
 matrix 0.022655 0 0 0.015679 44.1504 41.4897
 fill @g0
-opacity 0.2361
+opacity 0.4021
 rect -1559.2523 -150.6969 1339.6335 478.3572
+push
+matrix 1 0 0 0.70996 -211.1459 85.6679
 fill @g1
 path
-    move -219.6188 -150.6804
-    cubic -219.6188 -150.6804 -219.6188 327.6504 -219.6188 327.6504
-    cubic -76.7446 328.5509 125.7815 220.4807 125.7814 88.4542
-    cubic 125.7814 -43.5723 -33.6554 -150.6804 -219.6188 -150.6804
-    close
-end
-fill @g2
-path
-    move -1559.2523 -150.6804
-    cubic -1559.2523 -150.6804 -1559.2523 327.6504 -1559.2523 327.6504
-    cubic -1702.1265 328.5509 -1904.6525 220.4807 -1904.6525 88.4542
-    cubic -1904.6525 -43.5723 -1745.2157 -150.6804 -1559.2523 -150.6804
+    move -8.4729 -332.9037
+    cubic -8.4729 -332.9037 -8.4729 340.8396 -8.4729 340.8396
+    cubic 134.4013 342.1079 336.9274 189.888 336.9273 3.9246
+    cubic 336.9273 -182.0387 177.4905 -332.9036 -8.4729 -332.9037
     close
 end
 pop
 push
+matrix 1 0 0 0.70996 -1567.7248 85.6679
+fill @g1
+path
+    move 8.4725 -332.9037
+    cubic 8.4725 -332.9037 8.4725 340.8396 8.4725 340.8396
+    cubic -134.4017 342.1079 -336.9277 189.888 -336.9277 3.9246
+    cubic -336.9277 -182.0387 -177.4909 -332.9036 8.4725 -332.9037
+    close
+end
+pop
+end
+push
 translate -296.0005 -50.9998
-fill @g3
+fill @g2
 stroke #2E3436
 winding evenodd
 path
@@ -109,7 +111,7 @@ end
 fill #EDD400
 width 3
 roundrect 305.4826 55.6161 27.9766 17 1.8974
-fill @g4
+fill @g3
 stroke #C4A000
 width 1
 roundrect 305.4826 55.6161 27.9766 17 1.8974
@@ -318,9 +320,9 @@ end
 fill #2E3436
 opacity 1
 roundrect 303.9826 85.1161 31 11 0.8172
-fill @g5
+fill @g4
 roundrect 304.9826 86.1161 29 9 0.1297
-fill @g6
+fill @g5
 roundrect 304.9826 86.1161 29 3 0.1297
 fill #E9B96E
 roundrect 306.9826 87.1161 10.0364 2 0.1297
@@ -328,7 +330,7 @@ roundrect 318.9462 87.1161 4.0364 2 0.1297
 push
 translate 0.0311 -0.1295
 fill none
-stroke @g7
+stroke @g6
 opacity 0.1798
 path
     move 302.7812 52.5
@@ -351,13 +353,16 @@ path
     close
 end
 pop
+push
+matrix 1 0 0 0.291221 319.5938 93.5625
+fill @g7
+rect -14.5938 -1.9315 29.1875 3.863
+pop
 fill @g8
-rect 305 93 29.1875 1.125
-fill @g9
 opacity 0.4078
 roundrect 304.9826 86.1161 29 9 0.1297
 fill none
-stroke @g10
+stroke @g9
 opacity 1
 path
     move 302.7812 52.5938
@@ -380,8 +385,19 @@ path
 end
 push
 matrix 0.1875 0 0 0.1875 290.875 44.25
-fill @g11
-stroke @g12
+push
+matrix 0.611884 -0.471894 -0.471894 0.426243 163 216
+fill @g10
+stroke none
+opacity 0.6602
+path
+    move 313.0381 280.8745
+    arc 419.6464 16 50.5639 1 1 -44.7047 -115.1829
+    arc 419.6464 16 50.5639 1 1 313.0381 280.8745
+    close
+end
+pop
+stroke @g11
 width 5.3333
 opacity 0.6602
 path
@@ -391,10 +407,11 @@ path
     close
 end
 pop
+layer 296.0005 50.9998 48 48 0.25
 push
 translate 0 1
 stroke #FFFFFF
-opacity 0.034
+opacity 0.1359
 path
     move 308.5312 76.4688
     line 306.5625 78.4375
@@ -405,8 +422,8 @@ path
     close
 end
 pop
-stroke @g13
-opacity 0.1274
+stroke @g12
+opacity 0.5097
 path
     move 306.5529 78.4325
     line 306.5529 81.504
@@ -415,5 +432,6 @@ path
     line 308.5195 76.4659
     line 306.5529 78.4325
     line 306.5529 78.4325
+end
 end
 pop

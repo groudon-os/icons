@@ -1,7 +1,7 @@
 gvec 1
 canvas 48 48
 
-linear g0 23.4758 16.5236 30.6802 23.6978
+linear g0 23.4758 16.5236 30.6856 23.6923
     stop 0 #AD5F00
     stop 0.134829 #FFE16B
     stop 0.202244 #F9C440
@@ -11,7 +11,7 @@ linear g0 23.4758 16.5236 30.6802 23.6978
     stop 0.720381 #FFE16B
     stop 1 #AD5F00
 end
-linear g1 771.1227 -3.4422 779.0693 4.4613
+linear g1 771.1227 -3.4422 779.0655 4.4651
     stop 0 #555761
     stop 0.134829 #D4D4D4
     stop 0.202244 #ABACAE
@@ -21,41 +21,41 @@ linear g1 771.1227 -3.4422 779.0693 4.4613
     stop 0.720381 #D4D4D4
     stop 1 #7E8087
 end
-linear g2 31.0358 8.7841 38.2523 15.9704
+linear g2 31.0358 8.7841 38.2578 15.9649
     stop 0 #3E3E3E
     stop 0.5 #828282
     stop 1 #3C3C3C
 end
-linear g3 30.702 9.1198 37.9186 16.3061
+linear g3 30.702 9.1198 37.924 16.3006
     stop 0 #999999
     stop 0.5 #FFFFFF
     stop 1 #777777
 end
-linear g4 32.1955 7.6177 39.4121 14.804
+linear g4 32.1955 7.6177 39.4175 14.7985
     stop 0 #3E3E3E
     stop 0.5 #828282
     stop 1 #3C3C3C
 end
-linear g5 31.8618 7.9533 39.0783 15.1396
+linear g5 31.8618 7.9533 39.0838 15.1342
     stop 0 #999999
     stop 0.5 #FFFFFF
     stop 1 #777777
 end
-linear g6 33.3609 6.4456 40.5775 13.6319
+linear g6 33.3609 6.4456 40.5829 13.6264
     stop 0 #3E3E3E
     stop 0.5 #828282
     stop 1 #3C3C3C
 end
-linear g7 33.0272 6.7813 40.2437 13.9676
+linear g7 33.0272 6.7813 40.2492 13.9621
     stop 0 #999999
     stop 0.5 #FFFFFF
     stop 1 #777777
 end
-linear g8 10.7352 42.2468 5.9263 37.464
+linear g8 10.7352 42.2468 5.9286 37.4617
     stop 0 #FFF394
     stop 1 #FAFAFA
 end
-linear g9 4.0816 39.3336 8.4063 43.6699
+linear g9 4.0816 39.3336 8.4009 43.6753
     stop 0 #D48E15
     stop 1 #AD5F00
 end

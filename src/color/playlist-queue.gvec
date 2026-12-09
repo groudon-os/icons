@@ -1,7 +1,7 @@
 gvec 1
 canvas 48 48
 
-radial g0 -5.007 -39 3.3573
+radial g0 0 0 5.0095
     stop 0 #181818
     stop 1 #18181800
 end
@@ -20,43 +20,31 @@ linear g3 30.5676 11.8649 30.5676 38.0953
     stop 0.946944 #FFFFFF28
     stop 1 #FFFFFF64
 end
-radial g4 -10.007 -42 3.3573
-    stop 0 #181818
-    stop 1 #18181800
-end
-linear g5 23.9825 44.2678 23.9825 39.7496
+linear g4 23.9825 44.2678 23.9825 39.7496
     stop 0 #18181800
     stop 0.5 #181818
     stop 1 #18181800
 end
-linear g6 22.6009 8.0234 22.6009 42.2605
+linear g5 22.6009 8.0234 22.6009 42.2605
     stop 0 #64BAFF
     stop 1 #3689E6
 end
-linear g7 35.5676 8.9459 35.5676 41.0054
+linear g6 35.5676 8.9459 35.5676 41.0054
     stop 0 #FFFFFF
     stop 0.067816 #FFFFFF3C
     stop 0.946944 #FFFFFF28
     stop 1 #FFFFFF64
 end
-radial g8 41.993 44 3.3573
-    stop 0 #181818
-    stop 1 #18181800
-end
-radial g9 -16.007 -44 3.3573
-    stop 0 #181818
-    stop 1 #18181800
-end
-linear g10 29.9825 46.2678 29.9825 41.7496
+linear g7 29.9825 46.2678 29.9825 41.7496
     stop 0 #18181800
     stop 0.5 #181818
     stop 1 #18181800
 end
-linear g11 28.6009 6.0832 28.6009 44.2331
+linear g8 28.6009 6.0832 28.6009 44.2331
     stop 0 #9BDB4D
     stop 1 #68B723
 end
-linear g12 41.5676 7 41.5676 42.9454
+linear g9 41.5676 7 41.5676 42.9454
     stop 0 #FFFFFF
     stop 0.067816 #FFFFFF3C
     stop 0.946944 #FFFFFF28
@@ -65,9 +53,12 @@ end
 
 push
 scale -1 -1
+push
+matrix 1 0 0 0.44915 -5.007 -39
 fill @g0
 opacity 0.6
-rect -5 -41.25 5 4.5
+rect 0.007 -5.0095 5 10.0189
+pop
 pop
 fill @g1
 opacity 0.6
@@ -84,46 +75,59 @@ opacity 0.35
 roundrect 2.5 11.5 31 27 2
 push
 scale -1 -1
+push
+matrix 1 0 0 0.44915 -10.007 -42
+fill @g0
+stroke none
+opacity 0.6
+rect 0.007 -5.0095 5 10.0189
+pop
+pop
 fill @g4
 stroke none
 opacity 0.6
-rect -10 -44.25 5 4.5
-pop
-fill @g5
-stroke none
-opacity 0.6
 rect 10 39.75 26 4.5
-fill @g6
+fill @g5
 stroke #002E9980
 cap butt
 join miter
 opacity 1
 roundrect 6.5 7.5 33 35 3
 fill none
-stroke @g7
+stroke @g6
 cap round
 join round
 opacity 0.35
 roundrect 7.5 8.5 31 33 2
-fill @g8
+push
+matrix 1 0 0 0.44915 41.993 44
+fill @g0
 stroke none
 opacity 0.6
-rect 42 41.75 5 4.5
+rect 0.007 -5.0095 5 10.0189
+pop
 push
 scale -1 -1
-fill @g9
-rect -16 -46.25 5 4.5
+push
+matrix 1 0 0 0.44915 -16.007 -44
+fill @g0
+stroke none
+opacity 0.6
+rect 0.007 -5.0095 5 10.0189
 pop
-fill @g10
+pop
+fill @g7
+stroke none
+opacity 0.6
 rect 16 41.75 26 4.5
-fill @g11
+fill @g8
 stroke #206B0080
 cap butt
 join miter
 opacity 1
 roundrect 12.5 5.5 33 39 3
 fill none
-stroke @g12
+stroke @g9
 cap round
 join round
 opacity 0.35

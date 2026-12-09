@@ -1,7 +1,7 @@
 gvec 1
 canvas 48 48
 
-radial g0 25.0003 39.5 11
+radial g0 0 0 22
     stop 0 #000000
     stop 1 #00000000
 end
@@ -26,18 +26,20 @@ linear g4 22 11 22 43.9771
     stop 1 #FFFFFF64
 end
 
+push
+matrix 1 0 0 0.25 25.0003 39.5
 fill @g0
 opacity 0.2
 path
-    move 47.0003 39.5
-    cubic 47.0003 42.5376 37.1505 45 25.0003 45
-    cubic 12.85 45 3.0003 42.5376 3.0003 39.5
-    cubic 3.0003 36.4624 12.85 34 25.0003 34
-    cubic 37.1505 34 47.0003 36.4624 47.0003 39.5
+    move 22 0
+    cubic 22 12.1503 12.1502 22 0 22
+    cubic -12.1503 22 -22 12.1503 -22 0
+    cubic -22 -12.1503 -12.1503 -22 0 -22
+    cubic 12.1502 -22 22 -12.1503 22 0
     close
 end
+pop
 fill @g1
-opacity 1
 path
     move 9.5 2.5
     line 9.5 32.5

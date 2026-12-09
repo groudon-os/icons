@@ -1,96 +1,92 @@
 gvec 1
 canvas 64 64
 
-radial g0 53.9916 59 3.8766
+radial g0 0 0 6.0114
     stop 0 #181818
     stop 1 #18181800
 end
-radial g1 -10.0084 -59 3.8766
-    stop 0 #181818
-    stop 1 #18181800
-end
-linear g2 33.6627 61.5198 33.6627 56.4996
+linear g1 33.6627 61.5198 33.6627 56.4996
     stop 0 #18181800
     stop 0.5 #181818
     stop 1 #18181800
 end
-linear g3 38.5423 -59.7805 38.5423 -4.1807
+linear g2 38.5423 -59.7805 38.5423 -4.1807
     stop 0 #261E2B
     stop 1 #352F39
 end
-linear g4 32 4.7106 32 59.2894
+linear g3 32 4.7106 32 59.2894
     stop 0 #FFFFFF
     stop 0.063165 #FFFFFF3C
     stop 0.950563 #FFFFFF28
     stop 1 #FFFFFF64
 end
-linear g5 5.0948 14.7494 29.6814 46.9974
+linear g4 5.0948 14.7494 25.3615 49.5157
     stop 0 #FFFFFF
     stop 1 #FFFFFF00
 end
-radial g6 46.263 59.9977 5.2994
+radial g5 0 0 7
     stop 0 #000000
     stop 1 #00000000
 end
-radial g7 56.9576 59.9977 5.2993
-    stop 0 #000000
-    stop 1 #00000000
-end
-radial g8 45.3549 46.6248 7.3232
+radial g6 0 0 8.9681
     stop 0 #D1D1D1
     stop 1 #EAEAEA
 end
-linear g9 56 40 59 43
+linear g7 56 40 59 43
     stop 0 #FFFFFF
     stop 1 #FFFFFF00
 end
-radial g10 55.9786 46.6248 7.3232
-    stop 0 #D1D1D1
-    stop 1 #EAEAEA
-end
-radial g11 51.0216 39.2046 50.0033
+radial g8 0 0 55.404
     stop 0 #F89B7E
     stop 0.26238 #E35D4F
     stop 0.66094 #C6262E
     stop 1 #690B2C
 end
-linear g12 57 51 57 60
+linear g9 57 51 57.041 59.9998
     stop 0 #FFFFFF
     stop 0.444445 #FFFFFF3C
     stop 0.777778 #FFFFFF28
     stop 1 #FFFFFF64
 end
 
+push
+matrix 1 0 0 0.41588 53.9916 59
 fill @g0
 opacity 0.6
-rect 54 56.5 6 5
+rect 0.0084 -6.0113 6 12.0227
+pop
 push
 scale -1 -1
-fill @g1
-rect -10 -61.5 6 5
+push
+matrix 1 0 0 0.41588 -10.0084 -59
+fill @g0
+opacity 0.6
+rect 0.0084 -6.0113 6 12.0227
 pop
-fill @g2
+pop
+fill @g1
+opacity 0.6
 rect 10 56.5 44 5
 push
 scale 1 -1
-fill @g3
+fill @g2
 stroke #1A0E1FB2
 opacity 1
 roundrect 4.5 -59.5 55 55 6
 pop
 fill none
-stroke @g4
+stroke @g3
 cap round
 join round
 opacity 0.3
 roundrect 5.5 5.4288 53 53.1425 5
-push
+layer 0 0 64 64 0.15
 translate 0 -0.9998
 stroke #000000
 width 4
 cap butt
 join miter
-opacity 0.15
+opacity 1
 path
     move 15 20.0001
     cubic 11 20.0001 11 20.0001 11 24.0001
@@ -163,13 +159,14 @@ path
     close
 end
 pop
-pop
-push
+end
+layer 0 0 64 64 0.3
 translate 0.3954 7.1633
 stroke #000000
 width 2
 cap butt
 join miter
+opacity 1
 path
     move 48.6046 39.8368
     cubic 52.6046 39.8368 52.6046 39.8368 52.6046 35.8368
@@ -231,7 +228,7 @@ path
     line 28.6046 12.8368
     close
 end
-pop
+end
 stroke #FFFFFF
 width 2
 cap butt
@@ -347,7 +344,7 @@ path
     line 52 46
     close
 end
-fill @g5
+fill @g4
 path
     move 10.5 4.5
     cubic 7.176 4.5 4.5 7.176 4.5 10.5
@@ -358,44 +355,55 @@ path
     line 10.5 4.5
     close
 end
-fill @g6
+push
+matrix 1 0 0 0.573125 46.263 59.9977
+fill @g5
 winding evenodd
 opacity 0.4
 path
-    move 53.263 59.9977
-    cubic 53.263 62.2135 50.129 64.0096 46.263 64.0096
-    cubic 42.397 64.0096 39.263 62.2135 39.263 59.9977
-    cubic 39.263 57.7819 42.397 55.9858 46.263 55.9858
-    cubic 50.129 55.9858 53.263 57.7819 53.263 59.9977
+    move 7 0
+    cubic 7 3.8661 3.866 7 0 7
+    cubic -3.866 7 -7 3.8661 -7 0
+    cubic -7 -3.8661 -3.866 -7 0 -7
+    cubic 3.866 -7 7 -3.8661 7 0
     close
 end
-fill @g7
+pop
+push
+matrix 1 0 0 0.573125 56.9576 59.9977
+fill @g5
+winding evenodd
+opacity 0.4
 path
-    move 63.9576 59.9977
-    cubic 63.9576 62.2135 60.8235 64.0096 56.9576 64.0096
-    cubic 53.0916 64.0096 49.9576 62.2135 49.9576 59.9977
-    cubic 49.9576 57.7819 53.0916 55.9858 56.9576 55.9858
-    cubic 60.8235 55.9858 63.9576 57.7819 63.9576 59.9977
+    move 7 0
+    cubic 7 3.8661 3.8659 7 0 7
+    cubic -3.866 7 -7 3.8661 -7 0
+    cubic -7 -3.8661 -3.866 -7 0 -7
+    cubic 3.8659 -7 7 -3.8661 7 0
     close
 end
+pop
 push
 translate 0.8215 0
 push
 translate 0.273 0
-fill @g8
-winding nonzero
+push
+matrix 0.933262 -0.13335 -0.13335 0.73355 45.3549 46.6248
+fill @g6
 opacity 1
 path
-    move 50.034 46.6248
-    line 42.9489 33.5193
-    cubic 42.9489 33.5193 38.0027 43.9502 50.034 50.6366
+    move 5.1475 0.9357
+    line -5.2676 -18.8234
+    cubic -5.2676 -18.8234 -8.6229 -5.2137 5.9498 6.5507
     close
 end
+pop
 push
 matrix -1 0 0 1 101.3083 0
 fill none
-stroke @g9
+stroke @g7
 width 1
+opacity 1
 path
     move 58.0312 36.3438
     line 52.3438 46.9062
@@ -416,18 +424,21 @@ path
     close
 end
 pop
-fill @g10
-winding nonzero
+push
+matrix 0.933262 0.13335 0.13335 0.73355 55.9786 46.6248
+fill @g6
 opacity 1
 path
-    move 51.2996 46.6248
-    line 58.3847 33.5193
-    cubic 58.3847 33.5193 63.3309 43.9502 51.2996 50.6366
+    move -5.1473 0.9357
+    line 5.2678 -18.8235
+    cubic 5.2678 -18.8235 8.623 -5.2137 -5.9496 6.5506
     close
 end
+pop
 fill none
-stroke @g9
+stroke @g7
 width 1
+opacity 1
 path
     move 58.0312 36.3438
     line 52.3438 46.9062
@@ -447,34 +458,36 @@ end
 pop
 push
 matrix 0.998443 0 0 0.994471 0.9372 0.1791
-fill @g11
-winding nonzero
+push
+matrix 1 0 0 0.814544 51.0216 39.2046
+fill @g8
 opacity 1
 path
-    move 47.375 50.625
-    cubic 45.5297 50.7235 40.5938 51.8505 40.5938 55.3125
-    cubic 40.5938 59.2689 43.5266 60.6562 45.2812 60.6562
-    cubic 47.0359 60.6562 49.9007 59.3238 49.9688 55.3125
-    cubic 50.023 52.1148 48.8841 50.8218 47.9688 50.625
-    cubic 47.8543 50.6004 47.6386 50.6109 47.375 50.625
+    move -3.6466 14.0206
+    cubic -5.4919 14.1415 -10.4278 15.5252 -10.4278 19.7754
+    cubic -10.4278 24.6325 -7.495 26.3358 -5.7403 26.3358
+    cubic -3.9857 26.3358 -1.1209 24.7 -1.0528 19.7754
+    cubic -0.9986 15.8496 -2.1375 14.2623 -3.0528 14.0206
+    cubic -3.1673 13.9904 -3.383 14.0033 -3.6466 14.0206
     close
-    move 53.3125 50.625
-    cubic 52.3971 50.8218 51.2582 52.1148 51.3125 55.3125
-    cubic 51.3806 59.3238 54.2141 60.6562 55.9688 60.6562
-    cubic 57.7234 60.6562 60.6562 59.2689 60.6562 55.3125
-    cubic 60.6562 51.356 54.2279 50.4282 53.3125 50.625
+    move 2.2909 14.0206
+    cubic 1.3755 14.2623 0.2366 15.8496 0.2909 19.7754
+    cubic 0.359 24.7 3.1925 26.3358 4.9472 26.3358
+    cubic 6.7018 26.3358 9.6347 24.6325 9.6347 19.7754
+    cubic 9.6347 14.918 3.2063 13.7789 2.2909 14.0206
     close
-    move 47.375 53.1562
-    cubic 47.375 53.1562 47.9687 59.9987 44.375 57.3125
-    cubic 40.3788 54.3255 47.375 53.1562 47.375 53.1562
+    move -3.6466 17.1282
+    cubic -3.6466 17.1282 -3.0529 25.5285 -6.6466 22.2307
+    cubic -10.6428 18.5637 -3.6466 17.1282 -3.6466 17.1282
     close
-    move 53.875 53.1562
-    cubic 53.875 53.1562 60.9025 54.3255 56.9062 57.3125
-    cubic 53.3125 59.9987 53.875 53.1562 53.875 53.1562
+    move 2.8534 17.1282
+    cubic 2.8534 17.1282 9.8809 18.5637 5.8847 22.2307
+    cubic 2.2909 25.5285 2.8534 17.1282 2.8534 17.1282
     close
 end
+pop
 fill none
-stroke @g12
+stroke @g9
 width 1.0036
 opacity 0.5
 path

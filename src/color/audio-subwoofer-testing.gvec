@@ -39,7 +39,7 @@ linear g8 17.4737 37.0116 17.4737 38
     stop 0 #151515
     stop 1 #1F1F1F20
 end
-radial g9 24 44 7.1414
+radial g9 0 0 17
     stop 0 #000000
     stop 1 #00000000
 end
@@ -205,17 +205,20 @@ path
     cubic 16.8071 37.0116 16.8071 38 17.4737 38
     close
 end
+push
+matrix 1 0 0 0.176471 24 44
 fill @g9
 winding nonzero
 opacity 0.4
 path
-    move 41 44
-    cubic 41 45.6569 33.3888 47 24 47
-    cubic 14.6112 47 7 45.6569 7 44
-    cubic 7 42.3431 14.6112 41 24 41
-    cubic 33.3888 41 41 42.3431 41 44
+    move 17 0
+    cubic 17 9.3888 9.3888 17 0 17
+    cubic -9.3888 17 -17 9.3888 -17 0
+    cubic -17 -9.3888 -9.3888 -17 0 -17
+    cubic 9.3888 -17 17 -9.3888 17 0
     close
 end
+pop
 fill none
 stroke @g10
 width 1

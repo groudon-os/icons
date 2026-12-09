@@ -29,7 +29,7 @@ linear g5 17.6915 20.7094 19.6361 24.0181
     stop 0 #55576180
     stop 1 #55576100
 end
-linear g6 9.725 14.8255 16.2862 16.7163
+linear g6 9.725 14.8255 16.2806 16.7353
     stop 0 #ABACAE
     stop 1 #FAFAFA
 end

@@ -6,33 +6,29 @@ linear g0 26.7761 58.0002 26.7761 62
     stop 0.5 #000000
     stop 1 #00000000
 end
-radial g1 10.3743 59.9766 2.6264
+radial g1 0 0 3.5754
     stop 0 #000000
     stop 1 #00000000
 end
-radial g2 53.6257 59.9766 2.6264
-    stop 0 #000000
-    stop 1 #00000000
-end
-linear g3 23.3961 61.0035 23.3961 5.2172
+linear g2 23.3961 61.0035 23.3961 5.2172
     stop 0 #00000052
     stop 1 #00000047
 end
-linear g4 33.4881 5.7912 33.4881 59.9997
+linear g3 33.4881 5.7912 33.4881 59.9997
     stop 0 #F4F4F4
     stop 1 #DBDBDB
 end
-linear g5 24.147 6.7321 24.147 59.2378
+linear g4 24.147 6.7321 24.147 59.2378
     stop 0 #FFFFFF
     stop 0.009736 #FFFFFF3C
     stop 0.99001 #FFFFFF28
     stop 1 #FFFFFF64
 end
-linear g6 29.1713 60.9723 29.1713 5.2647
+linear g5 29.1713 60.9723 29.1713 5.2647
     stop 0 #A0A0A0
     stop 1 #C8C8C8
 end
-linear g7 42.4539 31.1221 48.1869 36.8266
+linear g6 42.4539 31.1221 48.1866 36.8268
     stop 0 #AD5F00
     stop 0.134829 #FFE16B
     stop 0.202244 #F9C440
@@ -42,7 +38,7 @@ linear g7 42.4539 31.1221 48.1869 36.8266
     stop 0.720381 #FFE16B
     stop 1 #AD5F00
 end
-linear g8 42.4539 31.1221 48.1869 36.8266
+linear g7 42.4539 31.1221 48.1866 36.8268
     stop 0 #555761
     stop 0.134829 #D4D4D4
     stop 0.202244 #ABACAE
@@ -52,41 +48,41 @@ linear g8 42.4539 31.1221 48.1869 36.8266
     stop 0.720381 #D4D4D4
     stop 1 #555761
 end
-linear g9 47.9676 25.473 53.7103 31.1871
+linear g8 47.9676 25.473 53.7101 31.1874
     stop 0 #555761
     stop 0.5 #ABACAE
     stop 1 #555761
 end
-linear g10 47.724 25.7178 53.4667 31.4319
+linear g9 47.724 25.7178 53.4664 31.4322
     stop 0 #ABACAE
     stop 0.5 #FAFAFA
     stop 1 #ABACAE
 end
-linear g11 48.8142 24.6223 54.5569 30.3364
+linear g10 48.8142 24.6223 54.5566 30.3367
     stop 0 #555761
     stop 0.5 #ABACAE
     stop 1 #555761
 end
-linear g12 48.5706 24.8671 54.3133 30.5812
+linear g11 48.5706 24.8671 54.313 30.5815
     stop 0 #ABACAE
     stop 0.5 #FAFAFA
     stop 1 #ABACAE
 end
-linear g13 49.6648 23.7675 55.4075 29.4816
+linear g12 49.6648 23.7675 55.4073 29.4819
     stop 0 #555761
     stop 0.5 #ABACAE
     stop 1 #555761
 end
-linear g14 49.4212 24.0123 55.1639 29.7264
+linear g13 49.4212 24.0123 55.1636 29.7267
     stop 0 #ABACAE
     stop 0.5 #FAFAFA
     stop 1 #ABACAE
 end
-linear g15 34.4104 48.4193 30.9411 44.9672
+linear g14 34.4104 48.4193 30.9412 44.967
     stop 0 #FFF394
     stop 1 #FAFAFA
 end
-linear g16 29.7208 46.2054 32.8419 49.3342
+linear g15 29.7208 46.2054 32.8369 49.3391
     stop 0 #D48E15
     stop 1 #AD5F00
 end
@@ -96,24 +92,30 @@ translate 0 -1
 fill @g0
 opacity 0.2
 rect 10.4675 58.0002 43.0649 3.9998
+push
+matrix 1 0 0 0.539611 10.3743 59.9766
 fill @g1
 path
-    move 10.4675 58.0003
-    cubic 10.4675 58.0003 10.4675 62 10.4675 62
-    cubic 8.8957 62.0075 6.6677 61.1038 6.6677 59.9999
-    cubic 6.6677 58.8959 8.4217 58.0003 10.4675 58.0003
+    move 0.0932 -3.6624
+    cubic 0.0932 -3.6624 0.0932 3.7496 0.0932 3.7496
+    cubic -1.4786 3.7635 -3.7066 2.089 -3.7066 0.0432
+    cubic -3.7066 -2.0027 -1.9526 -3.6624 0.0932 -3.6624
     close
 end
-fill @g2
+pop
+push
+matrix 1 0 0 0.539611 53.6257 59.9766
+fill @g1
 path
-    move 53.5325 58.0003
-    cubic 53.5325 58.0003 53.5325 62 53.5325 62
-    cubic 55.1043 62.0075 57.3323 61.1038 57.3323 59.9999
-    cubic 57.3323 58.8959 55.5783 58.0003 53.5325 58.0003
+    move -0.0932 -3.6624
+    cubic -0.0932 -3.6624 -0.0932 3.7496 -0.0932 3.7496
+    cubic 1.4786 3.7635 3.7066 2.089 3.7066 0.0432
+    cubic 3.7066 -2.0027 1.9526 -3.6624 -0.0932 -3.6624
     close
 end
+pop
 fill none
-stroke @g3
+stroke @g2
 width 0.9999
 join round
 opacity 1
@@ -124,7 +126,7 @@ path
     line 8.5 60.4717
     close
 end
-fill @g4
+fill @g3
 stroke none
 path
     move 10.3143 6
@@ -134,7 +136,7 @@ path
     close
 end
 fill none
-stroke @g5
+stroke @g4
 width 1
 cap round
 join miter
@@ -234,7 +236,7 @@ path
     move 46.8318 6.7252
     line 48.2311 59.3899
 end
-stroke @g6
+stroke @g5
 width 1
 cap butt
 join miter
@@ -408,7 +410,7 @@ path
     line 49.6236 32.5939
     close
 end
-fill @g7
+fill @g6
 winding nonzero
 opacity 1
 path
@@ -453,7 +455,7 @@ path
     cubic 55.1908 20.8771 53.4655 20.0436 52.9236 20.5883
     close
 end
-fill @g8
+fill @g7
 stroke #555761
 path
     move 53.5312 20.4277
@@ -485,7 +487,7 @@ path
     line 50.3185 23.2061
     close
 end
-fill @g9
+fill @g8
 stroke none
 opacity 1
 path
@@ -501,7 +503,7 @@ path
     line 47.3985 26.1404
     close
 end
-fill @g10
+fill @g9
 path
     move 47.1549 26.3852
     cubic 47.7494 25.9391 49.4176 26.776 50.9506 28.3013
@@ -514,7 +516,7 @@ path
     line 47.1549 26.3852
     close
 end
-fill @g11
+fill @g10
 path
     move 48.245 25.2897
     cubic 48.8396 24.8436 50.5077 25.6805 52.0407 27.2058
@@ -527,7 +529,7 @@ path
     line 48.245 25.2897
     close
 end
-fill @g12
+fill @g11
 path
     move 48.0014 25.5345
     cubic 48.596 25.0884 50.2641 25.9253 51.7971 27.4506
@@ -540,7 +542,7 @@ path
     line 48.0014 25.5345
     close
 end
-fill @g13
+fill @g12
 path
     move 49.0957 24.4349
     cubic 49.6902 23.9888 51.3584 24.8257 52.8914 26.351
@@ -553,7 +555,7 @@ path
     line 49.0957 24.4349
     close
 end
-fill @g14
+fill @g13
 path
     move 48.8521 24.6797
     cubic 49.4466 24.2336 51.1148 25.0705 52.6478 26.5958
@@ -567,8 +569,8 @@ path
     line 48.8521 24.6797
     close
 end
-fill @g15
-stroke @g16
+fill @g14
+stroke @g15
 join miter
 winding evenodd
 path

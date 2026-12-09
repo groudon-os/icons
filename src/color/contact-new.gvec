@@ -1,11 +1,11 @@
 gvec 1
 canvas 48 48
 
-radial g0 32 57.0002 12.9615
+radial g0 0 0 24
     stop 0 #000000
     stop 1 #00000000
 end
-radial g1 32 59.0006 8.9442
+radial g1 0 0 16
     stop 0 #000000
     stop 1 #00000000
 end
@@ -19,7 +19,7 @@ linear g3 23.4423 3.8468 23.4423 44.0097
     stop 0.834566 #FFFFFF28
     stop 1 #FFFFFF64
 end
-radial g4 36.884 27.0665 31.0195
+radial g4 0 0 32.3538
     stop 0 #CDF87E
     stop 0.26238 #A2E34F
     stop 0.66094 #68B723
@@ -40,22 +40,28 @@ end
 
 push
 matrix 0.708333 0 0 0.714283 1.3333 0.7846
+push
+matrix 1 0 0 0.291667 32 57.0002
 fill @g0
 opacity 0.2
 path
-    move 56 57.0017
-    arc 24 6.9986 0 1 1 8 57.0017
-    arc 24 6.9986 0 1 1 56 57.0017
+    move 24 0.0051
+    arc 24 23.9951 0 1 1 -24 0.0051
+    arc 24 23.9951 0 1 1 24 0.0051
     close
 end
+pop
+push
+matrix 1 0 0 0.312494 32 59.0006
 fill @g1
 opacity 0.4
 path
-    move 48 59.0017
-    arc 16 4.9989 0 1 1 16 59.0017
-    arc 16 4.9989 0 1 1 48 59.0017
+    move 16 0.0035
+    arc 16 15.9967 0 1 1 -16 0.0035
+    arc 16 15.9967 0 1 1 16 0.0035
     close
 end
+pop
 pop
 fill @g2
 path
@@ -143,29 +149,30 @@ path
 end
 push
 translate 0.0073 0.0274
+push
+matrix 1 0 0 0.919223 36.884 27.0665
 fill @g4
 stroke none
 opacity 1
 path
-    move 33.5 33.5
-    line 33.5 27.4726
-    line 40.5 27.4726
-    line 40.5 33.5
-    line 46.5073 33.5
-    line 46.5073 40.5
-    line 40.5 40.5
-    line 40.5 46.5073
-    line 33.5 46.5073
-    line 33.5 40.5
-    line 27.4927 40.5
-    line 27.4927 33.5
+    move -3.384 6.9988
+    line -3.384 0.4418
+    line 3.616 0.4418
+    line 3.616 6.9988
+    line 9.6233 6.9988
+    line 9.6233 14.614
+    line 3.616 14.614
+    line 3.616 21.1492
+    line -3.384 21.1492
+    line -3.384 14.614
+    line -9.3913 14.614
+    line -9.3913 6.9988
     close
 end
-fill none
+pop
 stroke @g5
 cap butt
 join miter
-opacity 0.5
 path
     move 34.5 35.4592
     line 34.5 28.5

@@ -1,24 +1,20 @@
 gvec 1
 canvas 48 48
 
-radial g0 38.4364 24.0283 3.3573
+radial g0 0 0 5.0095
     stop 0 #181818
     stop 1 #18181800
 end
-radial g1 -6.4504 -24.0283 3.3573
-    stop 0 #181818
-    stop 1 #18181800
-end
-linear g2 23.6527 26.2961 23.6527 21.7779
+linear g1 23.6527 26.2961 23.6527 21.7779
     stop 0 #18181800
     stop 0.5 #181818
     stop 1 #18181800
 end
-linear g3 36 -43.8068 36 -5.5058
+linear g2 36 -43.8068 36 -5.5058
     stop 0 #A56DE2
     stop 1 #7239B3
 end
-linear g4 39 7 39 42.9454
+linear g3 39 7 39 42.9454
     stop 0 #FFFFFF
     stop 0.067816 #FFFFFF3C
     stop 0.946944 #FFFFFF28
@@ -27,28 +23,35 @@ end
 
 push
 translate 1.5566 19.9717
+push
+matrix 1 0 0 0.44915 38.4364 24.0283
 fill @g0
 opacity 0.4
-rect 38.4434 21.7783 5 4.5
+rect 0.007 -5.0095 5 10.0189
+pop
 push
 scale -1 -1
-fill @g1
-rect -6.4434 -26.2783 5 4.5
+push
+matrix 1 0 0 0.44915 -6.4504 -24.0283
+fill @g0
+opacity 0.4
+rect 0.007 -5.0095 5 10.0189
 pop
-fill @g2
+pop
+fill @g1
+opacity 0.4
 rect 6.4434 21.7783 32 4.5
 pop
 push
 scale 1 -1
-fill @g3
+fill @g2
 stroke #45298199
 roundrect 4.5 -44.5 39 39 4
 pop
-push
+layer 0 0 48 48 0.2
 matrix -0.666667 0 0 0.666667 130.8333 -153.8333
 fill #FFFFFF
 winding evenodd
-opacity 0.2
 path
     move 182 263
     line 180.8 266
@@ -63,12 +66,11 @@ path
     line 182 267.2
     close
 end
-pop
-push
+end
+layer 0 0 48 48 0.2
 matrix -1 0 0 -1 212.5 262.5
 fill #FFFFFF
 winding evenodd
-opacity 0.2
 path
     move 178 247
     line 176.8 250
@@ -83,12 +85,11 @@ path
     line 178 251.2
     close
 end
-pop
-push
+end
+layer 0 0 48 48 0.2
 matrix 0.666667 0 0 -0.666667 -102.8333 188.8333
 fill #FFFFFF
 winding evenodd
-opacity 0.2
 path
     move 182 263
     line 180.8 266
@@ -103,12 +104,11 @@ path
     line 182 267.2
     close
 end
-pop
-push
+end
+layer 0 0 48 48 0.2
 matrix -0.666667 0 0 0.666667 138.8333 -138.8333
 fill #FFFFFF
 winding evenodd
-opacity 0.2
 path
     move 182 263
     line 180.8 266
@@ -123,12 +123,11 @@ path
     line 182 267.2
     close
 end
-pop
-push
+end
+layer 0 0 48 48 0.2
 matrix 0.666667 0 0 -0.666667 -84.8333 202.8333
 fill #FFFFFF
 winding evenodd
-opacity 0.2
 path
     move 182 263
     line 180.8 266
@@ -143,7 +142,7 @@ path
     line 182 267.2
     close
 end
-pop
+end
 fill #452981
 opacity 0.15
 path
@@ -291,7 +290,7 @@ path
     close
 end
 fill none
-stroke @g4
+stroke @g3
 cap round
 join round
 opacity 0.3

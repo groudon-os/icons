@@ -1,7 +1,7 @@
 gvec 1
 canvas 64 64
 
-radial g0 216.5712 205.1935 11.0998
+radial g0 0 0 17.2421
     stop 0 #FFFFFF
     stop 1 #D2D2D2
 end
@@ -21,11 +21,11 @@ linear g3 223 149.5 223 186.9412
     stop 0.983965 #FFFFFF28
     stop 1 #FFFFFF64
 end
-radial g4 223.1424 154.1959 10.4795
+radial g4 0 0 13.4366
     stop 0 #FFFFFF
     stop 1 #FFFFFF00
 end
-linear g5 217.8849 154.5972 220.9313 160.2763
+linear g5 217.8849 154.5972 221.3027 160.0432
     stop 0 #FFFFFF
     stop 1 #FFFFFF00
 end
@@ -46,7 +46,12 @@ end
 
 push
 translate -190 -148
+push
+matrix 1 0 0 0.414424 216.5712 205.1935
 fill @g0
+ellipse 5.9288 -4.0864 15 14.4779
+pop
+fill none
 stroke #00000066
 cap round
 join round
@@ -102,20 +107,23 @@ roundrect 213.5 148.5 18 40 9
 fill none
 stroke @g3
 roundrect 214.5 149.5 16 38 8
+push
+matrix 1 0 0 0.608276 223.1424 154.1959
 fill @g4
 stroke none
 opacity 0.9
 path
-    move 222.4854 148.9809
-    cubic 217.7731 148.9809 213.9854 152.7608 213.9854 157.4809
-    line 213.9854 170.0509
-    line 230.9854 170.0509
-    line 230.9854 157.4809
-    cubic 230.9854 152.7608 227.1978 148.9809 222.4854 148.9809
+    move -0.657 -8.5734
+    cubic -5.3693 -8.5734 -9.157 -2.3593 -9.157 5.4005
+    line -9.157 26.0655
+    line 7.843 26.0655
+    line 7.843 5.4005
+    cubic 7.843 -2.3593 4.0554 -8.5734 -0.657 -8.5734
     close
 end
+pop
 fill @g5
-opacity 1
+stroke none
 ellipse 219.9122 156.3137 4 3.9626
 fill #000000
 opacity 0.3
