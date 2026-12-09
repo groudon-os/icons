@@ -8,12 +8,12 @@ Upstream commit SHA: 15f39396167bc8eb188d9e256bc79058ff4615f9
 License: GNU General Public License v3.0 (see COPYING in this directory).
 
 Summary:
-  Canonical symbolic icons : 444 (431 upstream + 13 Rayquaza Pantheon fallbacks)
+  Canonical symbolic icons : 445 (431 upstream + 14 Rayquaza Pantheon fallbacks)
   Canonical color icons    : 531 (498 upstream + 9 composited MIME templates + 24 scalable cursors)
-  Total canonical .gvec    : 975
-  Symbolic aliases         : 87 (aliases.toml -> deduplicated in GVP2)
+  Total canonical .gvec    : 976
+  Symbolic aliases         : 88 (aliases.toml -> deduplicated in GVP2)
   Color aliases            : 218 (aliases.toml -> deduplicated in GVP2)
-  Total lookup names       : 1280
+  Total lookup names       : 1282
 
 Licensing Boundary:
   `assets/rayquaza/icons/` and the packed `icons.gvp` / `core_icons.gvp` archives
@@ -93,7 +93,7 @@ Conversion Warnings / Approximations (54 icons):
   color/user-trash: gradient 'linearGradient3055' uses spreadMethod='reflect' (GVEC v1 pads endpoint stops); gradient 'linearGradient3076' uses spreadMethod='reflect' (GVEC v1 pads endpoint stops)
   color/user-trash-full: gradient 'linearGradient3055' uses spreadMethod='reflect' (GVEC v1 pads endpoint stops); gradient 'linearGradient3410' uses spreadMethod='reflect' (GVEC v1 pads endpoint stops); gradient 'linearGradient3090' uses spreadMethod='reflect' (GVEC v1 pads endpoint stops)
 
-Symbolic Icons (src/symbolic/*.gvec — 444 files):
+Symbolic Icons (src/symbolic/*.gvec — 445 files):
   symbolic/ac-adapter-symbolic.gvec <- elementary/icons:devices/symbolic/ac-adapter-symbolic.svg
   symbolic/accessories-calculator-symbolic.gvec <- elementary/icons:apps/symbolic/accessories-calculator-symbolic.svg
   symbolic/accessories-text-editor-symbolic.gvec <- elementary/icons:apps/symbolic/accessories-text-editor-symbolic.svg
@@ -502,6 +502,7 @@ Symbolic Icons (src/symbolic/*.gvec — 444 files):
   symbolic/view-pin-symbolic.gvec <- elementary/icons:actions/symbolic/view-pin-symbolic.svg
   symbolic/view-refresh-symbolic.gvec <- elementary/icons:actions/symbolic/view-refresh-symbolic.svg
   symbolic/view-restore-symbolic.gvec <- elementary/icons:actions/symbolic/view-restore-symbolic.svg
+  symbolic/view-sidebar-end-symbolic.gvec <- Rayquaza Pantheon-matched 16x16 symbolic (not present in upstream elementary/icons)
   symbolic/view-sort-ascending-symbolic.gvec <- elementary/icons:actions/symbolic/view-sort-ascending-symbolic.svg
   symbolic/view-sort-descending-symbolic.gvec <- elementary/icons:actions/symbolic/view-sort-descending-symbolic.svg
   symbolic/weather-clear-night-symbolic.gvec <- elementary/icons:status/symbolic/weather-clear-night-symbolic.svg
