@@ -1,5 +1,6 @@
 gvec 1
 canvas 24 24
+hotspot 12 7
 
 winding evenodd
 opacity 0.05

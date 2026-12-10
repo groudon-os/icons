@@ -1,5 +1,6 @@
 gvec 1
 canvas 24 24
+hotspot 9 9
 
 linear g0 17.0798 20.9937 17.0798 10.9898
     stop 0 #3A9104

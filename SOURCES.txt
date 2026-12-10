@@ -11,9 +11,9 @@ Summary:
   Canonical symbolic icons : 445 (431 upstream + 14 Rayquaza Pantheon fallbacks)
   Canonical color icons    : 531 (498 upstream + 9 composited MIME templates + 24 scalable cursors)
   Total canonical .gvec    : 976
-  Symbolic aliases         : 88 (aliases.toml -> deduplicated in GVP2)
+  Symbolic aliases         : 89 (aliases.toml -> deduplicated in GVP2)
   Color aliases            : 218 (aliases.toml -> deduplicated in GVP2)
-  Total lookup names       : 1282
+  Total lookup names       : 1283
 
 Licensing Boundary:
   `assets/rayquaza/icons/` and the packed `icons.gvp` / `core_icons.gvp` archives
@@ -30,7 +30,9 @@ Build & Adaptation Notes:
     `base-executable`, `decoration-template`) are composited into real MIME icons
     rather than emitted as standalone icons.
   - Upstream `cursors/cursors_scalable/` are included as `cursor-<name>.gvec`
-    (using frame `_01` for animated `progress` and `wait` cursors).
+    with exact upstream `hotspot X Y` coordinates from each cursor's `metadata.json`,
+    and full 16-frame animated GVEC (`loop infinite`, 16 x `frame 40 ... end`) for
+    `cursor-progress.gvec` (`progress_01..16.svg`) and `cursor-wait.gvec` (`wait_01..16.svg`).
   - Upstream `<filter>` elements containing `<feGaussianBlur>` were translated to
     Spec 13 §9 `blur R`; upstream `<mask>` elements were translated to Spec 13 §9
     `mask ... content ... end` with sRGB luminance-to-alpha conversion; `<style>`
@@ -643,30 +645,30 @@ Full-Color Icons (src/color/*.gvec — 531 files):
   color/computer-fail.gvec <- elementary/icons:status/64/computer-fail.svg
   color/computer-laptop.gvec <- elementary/icons:devices/64/computer-laptop.svg
   color/contact-new.gvec <- elementary/icons:actions/48/contact-new.svg
-  color/cursor-alias.gvec <- elementary/icons:cursors/cursors_scalable/alias/alias.svg
-  color/cursor-all-scroll.gvec <- elementary/icons:cursors/cursors_scalable/all-scroll/all-scroll.svg
-  color/cursor-cell.gvec <- elementary/icons:cursors/cursors_scalable/cell/cell.svg
-  color/cursor-context-menu.gvec <- elementary/icons:cursors/cursors_scalable/context-menu/context-menu.svg
-  color/cursor-copy.gvec <- elementary/icons:cursors/cursors_scalable/copy/copy.svg
-  color/cursor-crosshair.gvec <- elementary/icons:cursors/cursors_scalable/crosshair/crosshair.svg
-  color/cursor-default.gvec <- elementary/icons:cursors/cursors_scalable/default/default.svg
-  color/cursor-ew-resize.gvec <- elementary/icons:cursors/cursors_scalable/ew-resize/ew-resize.svg
-  color/cursor-grab.gvec <- elementary/icons:cursors/cursors_scalable/grab/grab.svg
-  color/cursor-grabbing.gvec <- elementary/icons:cursors/cursors_scalable/grabbing/grabbing.svg
-  color/cursor-help.gvec <- elementary/icons:cursors/cursors_scalable/help/help.svg
-  color/cursor-move.gvec <- elementary/icons:cursors/cursors_scalable/move/move.svg
-  color/cursor-nesw-resize.gvec <- elementary/icons:cursors/cursors_scalable/nesw-resize/nesw-resize.svg
-  color/cursor-no-drop.gvec <- elementary/icons:cursors/cursors_scalable/no-drop/no-drop.svg
-  color/cursor-not-allowed.gvec <- elementary/icons:cursors/cursors_scalable/not-allowed/not-allowed.svg
-  color/cursor-ns-resize.gvec <- elementary/icons:cursors/cursors_scalable/ns-resize/ns-resize.svg
-  color/cursor-nwse-resize.gvec <- elementary/icons:cursors/cursors_scalable/nwse-resize/nwse-resize.svg
-  color/cursor-pointer.gvec <- elementary/icons:cursors/cursors_scalable/pointer/pointer.svg
-  color/cursor-progress.gvec <- elementary/icons:cursors/cursors_scalable/progress/progress_01.svg
-  color/cursor-text.gvec <- elementary/icons:cursors/cursors_scalable/text/text.svg
-  color/cursor-vertical-text.gvec <- elementary/icons:cursors/cursors_scalable/vertical-text/vertical-text.svg
-  color/cursor-wait.gvec <- elementary/icons:cursors/cursors_scalable/wait/wait_01.svg
-  color/cursor-zoom-in.gvec <- elementary/icons:cursors/cursors_scalable/zoom-in/zoom-in.svg
-  color/cursor-zoom-out.gvec <- elementary/icons:cursors/cursors_scalable/zoom-out/zoom-out.svg
+  color/cursor-alias.gvec <- elementary/icons:cursors/cursors_scalable/alias/{alias.svg,metadata.json} (hotspot 9 9)
+  color/cursor-all-scroll.gvec <- elementary/icons:cursors/cursors_scalable/all-scroll/{all-scroll.svg,metadata.json} (hotspot 12 11)
+  color/cursor-cell.gvec <- elementary/icons:cursors/cursors_scalable/cell/{cell.svg,metadata.json} (hotspot 12 11)
+  color/cursor-context-menu.gvec <- elementary/icons:cursors/cursors_scalable/context-menu/{context-menu.svg,metadata.json} (hotspot 7 4)
+  color/cursor-copy.gvec <- elementary/icons:cursors/cursors_scalable/copy/{copy.svg,metadata.json} (hotspot 9 9)
+  color/cursor-crosshair.gvec <- elementary/icons:cursors/cursors_scalable/crosshair/{crosshair.svg,metadata.json} (hotspot 12 11)
+  color/cursor-default.gvec <- elementary/icons:cursors/cursors_scalable/default/{default.svg,metadata.json} (hotspot 7 4)
+  color/cursor-ew-resize.gvec <- elementary/icons:cursors/cursors_scalable/ew-resize/{ew-resize.svg,metadata.json} (hotspot 12 12)
+  color/cursor-grab.gvec <- elementary/icons:cursors/cursors_scalable/grab/{grab.svg,metadata.json} (hotspot 12 7)
+  color/cursor-grabbing.gvec <- elementary/icons:cursors/cursors_scalable/grabbing/{grabbing.svg,metadata.json} (hotspot 9 9)
+  color/cursor-help.gvec <- elementary/icons:cursors/cursors_scalable/help/{help.svg,metadata.json} (hotspot 7 4)
+  color/cursor-move.gvec <- elementary/icons:cursors/cursors_scalable/move/{move.svg,metadata.json} (hotspot 7 4)
+  color/cursor-nesw-resize.gvec <- elementary/icons:cursors/cursors_scalable/nesw-resize/{nesw-resize.svg,metadata.json} (hotspot 12 11)
+  color/cursor-no-drop.gvec <- elementary/icons:cursors/cursors_scalable/no-drop/{no-drop.svg,metadata.json} (hotspot 9 9)
+  color/cursor-not-allowed.gvec <- elementary/icons:cursors/cursors_scalable/not-allowed/{not-allowed.svg,metadata.json} (hotspot 7 4)
+  color/cursor-ns-resize.gvec <- elementary/icons:cursors/cursors_scalable/ns-resize/{ns-resize.svg,metadata.json} (hotspot 12 11)
+  color/cursor-nwse-resize.gvec <- elementary/icons:cursors/cursors_scalable/nwse-resize/{nwse-resize.svg,metadata.json} (hotspot 12 11)
+  color/cursor-pointer.gvec <- elementary/icons:cursors/cursors_scalable/pointer/{pointer.svg,metadata.json} (hotspot 9 5)
+  color/cursor-progress.gvec <- elementary/icons:cursors/cursors_scalable/progress/{progress_01..16.svg,metadata.json} (hotspot 7 4, 16 frames @ 40ms, loop infinite)
+  color/cursor-text.gvec <- elementary/icons:cursors/cursors_scalable/text/{text.svg,metadata.json} (hotspot 11 10)
+  color/cursor-vertical-text.gvec <- elementary/icons:cursors/cursors_scalable/vertical-text/{vertical-text.svg,metadata.json} (hotspot 11 11)
+  color/cursor-wait.gvec <- elementary/icons:cursors/cursors_scalable/wait/{wait_01..16.svg,metadata.json} (hotspot 12 10, 16 frames @ 40ms, loop infinite)
+  color/cursor-zoom-in.gvec <- elementary/icons:cursors/cursors_scalable/zoom-in/{zoom-in.svg,metadata.json} (hotspot 10 10)
+  color/cursor-zoom-out.gvec <- elementary/icons:cursors/cursors_scalable/zoom-out/{zoom-out.svg,metadata.json} (hotspot 10 10)
   color/dialog-error.gvec <- elementary/icons:status/64/dialog-error.svg
   color/dialog-fill-and-stroke.gvec <- elementary/icons:actions/24/dialog-fill-and-stroke.svg
   color/dialog-information.gvec <- elementary/icons:status/64/dialog-information.svg
